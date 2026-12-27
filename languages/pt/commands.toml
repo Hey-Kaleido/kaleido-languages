@@ -1,0 +1,256 @@
+# O que as pessoas dizem, não o que o Kaleido responde. The notes on each list are in languages/en/commands.toml.
+common = [
+  "o", "os", "um", "uma", "do", "da", "no", "na", "em", "com", "para", "que", "de", "às", "até", "meu", "minha", "hoje", "amanhã", "me lembre", "lembre-me",
+  "lembre", "lembra", "agende", "marque", "crie", "coloque", "cancele", "daqui", "minuto", "minutos", "hora", "horas",
+]
+elisions = []
+trailing = ["e", "a", "de", "o", "para", "que", "às", "em", "por favor"]
+show_day = ["o que tenho", "o que eu tenho", "o que tem hoje", "meu dia", "minha agenda", "minhas reuniões", "meus compromissos", "agenda de hoje"]
+
+[reminder]
+ask = ["me lembre", "me lembra", "lembre-me", "lembra-me", "me avise", "me avisa", "avise-me", "lembrete"]
+leading = ["crie", "cria", "criar", "adicione", "adiciona", "coloque", "um", "que", "de", "para", "por favor"]
+
+[event]
+ask = ["agende", "agenda", "agendar", "marque", "marca", "marcar", "crie", "cria", "criar", "adicione", "adiciona", "coloque", "coloca"]
+leading = [
+  "agende", "agenda", "agendar", "marque", "marca", "marcar", "crie", "cria", "criar", "adicione", "adiciona", "coloque", "coloca", "um", "uma", "evento",
+  "de", "para", "por favor",
+]
+nouns = ["reunião", "encontro", "consulta", "compromisso", "evento", "chamada", "ligação", "almoço", "jantar"]
+
+[timer]
+nouns = ["temporizador", "timer", "pomodoro", "cronômetro", "contagem regressiva"]
+cancel = ["cancele", "cancela", "cancelar", "pare", "para", "remova", "desligue", "desliga"]
+
+[awake]
+start = ["acordado", "acordada", "não durma", "não dorme", "não deixe dormir", "não deixa dormir", "não deixe o mac dormir", "não deixa o mac dormir"]
+stop = ["pode dormir", "deixe dormir", "deixa dormir", "deixe o mac dormir", "deixa o mac dormir", "vá dormir", "volte a dormir", "pare de ficar acordado"]
+until = ["até"]
+
+[music]
+play = [
+  "toque música", "toca música", "tocar música", "toque a música", "toca a música", "coloque música", "coloca música", "põe música", "bota música", "dá play",
+  "continue a música", "continua a música",
+]
+play_alone = ["play", "tocar"]
+pause = ["pause", "pausa", "pausar", "pare a música", "para a música", "parar a música"]
+next = ["próxima música", "próxima faixa", "pule essa música", "pula essa música", "pule a música", "pula a música"]
+previous = ["música anterior", "faixa anterior", "volte a música", "volta a música"]
+
+[numbers]
+words = { zero = 0, um = 1, uma = 1, primeiro = 1, dois = 2, duas = 2, "três" = 3, quatro = 4, cinco = 5, seis = 6, sete = 7, oito = 8, nove = 9, dez = 10, onze = 11, doze = 12, treze = 13, catorze = 14, quatorze = 14, quinze = 15, dezesseis = 16, dezessete = 17, dezoito = 18, dezenove = 19, vinte = 20, trinta = 30, quarenta = 40, cinquenta = 50 }
+one = []
+link = ["e"]
+ordinal_endings = ["º"]
+
+[lengths]
+minute = ["minuto", "minutos", "min"]
+hour = ["hora", "horas", "h"]
+day = ["dia", "dias"]
+week = ["semana", "semanas"]
+whole = { "meia hora" = 30, "um quarto de hora" = 15 }
+after_hours = { "e meia" = 30 }
+from_now = ["em", "daqui a", "dentro de"]
+lasting = ["por", "durante", "de"]
+
+[parts]
+morning = ["de manhã", "da manhã", "pela manhã", "na manhã", "esta manhã", "de madrugada", "da madrugada"]
+afternoon = ["à tarde", "de tarde", "da tarde", "pela tarde", "esta tarde", "hoje à tarde"]
+night = ["à noite", "de noite", "da noite", "esta noite", "hoje à noite"]
+after_day = { morning = [], afternoon = [], night = [] }
+
+[clock]
+lead = ["às", "até", "até às", "a partir das"]
+# "a uma" is also "to one", so it needs an hour.
+weak_lead = ["", "à", "até à"]
+whole = { "ao meio-dia" = 720, "ao meio dia" = 720, "até o meio-dia" = 720, "até o meio dia" = 720, "até meio-dia" = 720, "à uma da tarde" = 780, "à meia-noite" = 1439, "à meia noite" = 1439, "até a meia-noite" = 1439, "até a meia noite" = 1439, "até meia-noite" = 1439 }
+before = { "quinze para as" = -15, "dez para as" = -10, "cinco para as" = -5 }
+after = { "e meia" = 30 }
+link = ["e"]
+hour_words = ["hora", "horas", "h"]
+sharp = ["em ponto"]
+
+[days]
+today = ["hoje"]
+tomorrow = ["amanhã"]
+after_tomorrow = ["depois de amanhã"]
+lead = ["", "na", "no", "nesta", "neste", "esta", "este", "próxima", "próximo", "na próxima", "no próximo"]
+after_weekday = ["que vem"]
+weekdays = [
+  ["segunda", "segunda-feira", "segunda feira"], ["terça", "terça-feira", "terça feira"], ["quarta", "quarta-feira", "quarta feira"],
+  ["quinta", "quinta-feira", "quinta feira"], ["sexta", "sexta-feira", "sexta feira"], ["sábado"], ["domingo"],
+]
+months = [["janeiro"], ["fevereiro"], ["março"], ["abril"], ["maio"], ["junho"], ["julho"], ["agosto"], ["setembro"], ["outubro"], ["novembro"], ["dezembro"]]
+dates = ["dia {day} de {month}", "no dia {day} de {month}", "em {day} de {month}", "{day} de {month}", "dia {day}", "no dia {day}"]
+
+[repeats]
+daily = ["todo dia", "todos os dias", "cada dia", "diariamente"]
+weekdays = ["dias úteis", "em dias úteis", "nos dias úteis", "todo dia útil", "de segunda a sexta", "de segunda à sexta"]
+weekly = ["toda semana", "todas as semanas", "cada semana", "uma vez por semana"]
+monthly = ["todo mês", "todos os meses", "cada mês", "uma vez por mês"]
+parts = { morning = ["toda manhã", "todas as manhãs"], afternoon = ["toda tarde", "todas as tardes"], night = ["toda noite", "todas as noites"] }
+every = ["toda", "todo", "cada", "todas as", "todos os"]
+on = ["às", "nas", "aos", "nos"]
+and = ["e"]
+many = [
+  ["segundas", "segundas-feiras", "segundas feiras"], ["terças", "terças-feiras", "terças feiras"], ["quartas", "quartas-feiras", "quartas feiras"],
+  ["quintas", "quintas-feiras", "quintas feiras"], ["sextas", "sextas-feiras", "sextas feiras"], ["sábados"], ["domingos"],
+]
+
+[requests]
+polite = ["oi", "olá", "ei", "kaleido", "por favor", "você", "pode", "poderia"]
+articles = ["o", "a", "os", "as", "app", "aplicativo", "de", "do", "da"]
+ending = ["por favor"]
+agenda = ["me lembre", "me lembra", "lembre-me", "agende"]
+help = ["o que você pode fazer", "o que você sabe fazer", "o que você faz", "ajuda"]
+copied = ["o que copiei", "o que eu copiei", "o texto copiado", "a área de transferência", "minha área de transferência"]
+clips = ["histórico da área de transferência", "histórico de cópias", "minhas cópias"]
+clips_question = ["o que copiei", "o que eu copiei"]
+microphone = ["microfone"]
+wifi = ["wifi", "wi fi", "wi-fi"]
+bluetooth = ["bluetooth"]
+turn_on = ["ative", "ativa", "ativar", "ligue", "liga", "ligar", "abra"]
+turn_off = ["desative", "desativa", "desativar", "desligue", "desliga", "desligar", "silencie", "silencia", "feche"]
+call = ["discord", "chamada"]
+leave_call = ["saia da chamada", "sai da chamada", "sair da chamada", "desligue a chamada", "encerre a chamada"]
+deafen = ["ensurdecer", "ensurdeça"]
+undeafen = ["volte a ouvir", "pare de ensurdecer"]
+load = ["cpu", "ram", "gpu", "placa de vídeo", "processador", "uso de memória", "quanta memória"]
+listen = ["ouvir algo", "ouvir música", "escutar algo", "escutar música"]
+battery = ["bateria"]
+storage = ["espaço livre", "espaço me resta", "espaço resta", "espaço eu tenho", "espaço tenho", "espaço em disco"]
+dark = ["modo escuro"]
+light = ["modo claro"]
+screen_off = ["desligue a tela", "desliga a tela", "desligar a tela", "apague a tela", "apaga a tela"]
+screenshot = ["captura de tela", "capture a tela", "tire um print", "tira um print", "print da tela"]
+mute = ["silencie", "silencia", "silenciar", "tire o som", "tira o som", "sem som", "mudo"]
+unmute = ["ative o som", "ativa o som", "volte o som", "tire do mudo", "tira do mudo"]
+screen = ["tela"]
+record = ["grave", "grava", "gravar", "comece a gravar", "começa a gravar", "inicie a gravação", "inicia a gravação"]
+stop_recording = ["pare de gravar", "para de gravar", "pare a gravação", "para a gravação", "termine a gravação", "encerre a gravação"]
+read_screen = [
+  "copie o texto da tela", "copia o texto da tela", "copie o texto de uma janela", "copie o texto da janela", "leia a tela", "lê a tela", "leia o qr",
+  "leia o código qr", "escaneie o qr",
+]
+pick_color = ["escolha uma cor", "copie uma cor", "pegue uma cor", "que cor é essa", "conta-gotas"]
+go_live = ["comece a transmitir", "começa a transmitir", "inicie a transmissão", "inicia a transmissão", "inicie a live", "inicia a live", "entre ao vivo"]
+end_stream = ["pare de transmitir", "pare a transmissão", "para a transmissão", "encerre a transmissão", "termine a transmissão", "encerre a live", "termine a live"]
+lyrics = ["letra da música", "letra dessa música", "letra desta música", "a letra", "o que diz a música", "o que diz essa música"]
+volume = ["volume", "aumente o som", "aumenta o som", "abaixe o som", "abaixa o som"]
+up = ["aumente", "aumenta", "aumentar", "suba"]
+down = ["abaixe", "abaixa", "abaixar", "diminua", "diminui", "diminuir"]
+maximum = ["máximo", "max"]
+shortcut = ["execute o atalho", "executa o atalho", "rode o atalho", "roda o atalho", "use o atalho", "atalho"]
+note = ["crie uma nota", "cria uma nota", "faça uma nota", "faz uma nota", "tome nota", "nova nota", "anote", "anota", "nota"]
+note_leading = ["que", "de"]
+mail = [
+  "escreva um e-mail", "escreve um e-mail", "escreva um email", "escreve um email", "redija um e-mail", "redija um email", "novo e-mail", "novo email",
+]
+mail_leading = ["que", "diga", "dizendo"]
+route = [
+  "como chego a", "como chego em", "como chego no", "como chego na", "como chegar a", "como chegar em", "como chegar no", "como chegar na", "como ir para",
+  "me leve para", "me leva para", "me leve a", "me leva a",
+]
+files = ["procure o arquivo", "procura o arquivo", "busque o arquivo", "encontre o arquivo", "ache o arquivo", "procure os arquivos"]
+search = ["procure", "procura", "procurar", "procure por", "pesquise", "pesquisa", "pesquisar", "pesquise por", "busque", "busca", "buscar", "busque por"]
+open = ["abra", "abre", "abrir"]
+want = [
+  "quero ver", "quero abrir", "quero usar", "preciso ver", "preciso abrir", "preciso de", "preciso", "me mostre", "me mostra", "mostre", "mostra", "vá para",
+  "vai para",
+]
+quit = ["feche", "fecha", "fechar", "encerre"]
+place_link = ["em", "no", "na", "nos"]
+mixer = [
+  "mixer", "mixer de volume", "misturador de volume", "volume dos aplicativos", "volume dos apps", "volume de cada app", "volume de cada aplicativo",
+  "volume por app",
+]
+put = ["coloque", "coloca", "deixe", "deixa", "põe", "ponha"]
+put_up = []
+put_down = []
+softer = ["abaixe o", "abaixa o", "abaixe o som do", "abaixa o som do", "diminua o", "diminui o"]
+louder = ["aumente o", "aumenta o", "aumente o som do", "aumenta o som do"]
+move = []
+of_volume = ["volume do", "volume da", "volume de", "som do", "som da"]
+percent = ["por cento"]
+level_link = ["para", "em", "a"]
+generic_sound = [
+  "mac", "computador", "sistema", "som", "áudio", "volume", "tudo", "alto-falantes", "caixas", "música", "temporizador", "alarme", "brilho", "tamanho",
+  "discord", "chamada",
+]
+chat = ["chat da twitch", "chat do twitch", "chat da live", "chat do stream", "chat da minha live", "chat do meu canal"]
+theme = ["tema"]
+hide = ["oculte", "oculta", "esconda", "esconde", "tire", "tira"]
+controls = ["controles", "controles rápidos", "central de controle", "meus controles"]
+wallpaper = ["papel de parede", "papéis de parede", "plano de fundo"]
+widget = ["widget", "widgets"]
+remove = ["remova", "remove", "remover", "tire", "tira", "oculte", "esconda", "exclua", "apague"]
+mentions = ["anote", "anota", "nota", "me lembre", "me lembra", "lembre-me", "agende", "escreva"]
+
+[themes]
+black = ["preto"]
+graphite = ["grafite"]
+dusk = ["entardecer", "pôr do sol"]
+ocean = ["oceano"]
+forest = ["floresta"]
+orchid = ["orquídea"]
+
+[widgets]
+clock = ["relógio", "hora"]
+day = ["dia", "calendário", "lembretes"]
+music = ["música"]
+focus = ["temporizador", "foco"]
+load = ["processador", "memória", "desempenho"]
+week = ["semana"]
+
+[places]
+you_tube = ["youtube"]
+maps = ["mapas"]
+web = ["google", "internet", "web"]
+files = ["meus arquivos"]
+
+[apps]
+around = ["o", "a", "os", "as", "meu", "minha", "meus", "minhas", "um", "uma", "app", "aplicativo", "de", "do", "da", "por", "favor"]
+calendar = ["calendário", "agenda"]
+browser = ["navegador", "internet", "web"]
+mail = ["e-mail", "e-mails", "email", "emails", "correio", "caixa de entrada"]
+music = ["música", "músicas", "player", "player de música"]
+notes = ["notas", "anotações"]
+terminal = ["terminal", "console", "linha de comando"]
+files = ["arquivos", "pastas", "gerenciador de arquivos"]
+messages = ["mensagens"]
+maps = ["mapas", "mapa"]
+photos = ["fotos", "galeria"]
+reminders = ["lembretes", "tarefas", "pendências"]
+calculator = ["calculadora"]
+system_settings = ["ajustes", "configurações", "preferências", "ajustes do sistema", "configurações do sistema"]
+store = ["loja", "loja de apps", "loja de aplicativos"]
+
+[math]
+ask = ["quanto é", "quanto são", "quanto dá", "calcule", "calcula", "converta", "converte"]
+plus = ["mais"]
+minus = ["menos"]
+times = ["vezes", "multiplicado por"]
+divided = ["dividido por"]
+percent_of = ["% de", "por cento de"]
+to = ["em", "para"]
+degrees = ["graus"]
+
+[units]
+km = ["quilômetro", "quilômetros"]
+m = ["metro", "metros"]
+cm = ["centímetro", "centímetros"]
+mm = ["milímetro", "milímetros"]
+mi = ["milha", "milhas"]
+yd = ["jarda", "jardas"]
+ft = ["pé", "pés"]
+in = ["polegada", "polegadas"]
+kg = ["quilo", "quilos", "quilograma", "quilogramas"]
+g = ["grama", "gramas"]
+lb = ["libra", "libras"]
+oz = ["onça", "onças"]
+l = ["litro", "litros"]
+ml = ["mililitro", "mililitros"]
+gal = ["galão", "galões"]
+celsius = ["celsius", "centígrados"]
+fahrenheit = ["fahrenheit"]

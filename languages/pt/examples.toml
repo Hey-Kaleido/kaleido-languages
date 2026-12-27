@@ -1,0 +1,272 @@
+# Sentences and what each must do. The clock says Friday, December 25, 2026, 15:00.
+[[example]]
+say = "me lembre de ligar para a Ana amanhã às 10"
+does = 'CreateReminder { title: "Ligar para a Ana", when: Some(When { at: 2026-12-26T10:00:00Z, has_time: true }), repeats: None }'
+
+[[example]]
+say = "me lembre em 20 minutos de tirar o bolo"
+does = 'CreateReminder { title: "Tirar o bolo", when: Some(When { at: 2026-12-25T15:20:00Z, has_time: true }), repeats: None }'
+
+[[example]]
+say = "lembre-me de pagar o aluguel na segunda de manhã"
+does = 'CreateReminder { title: "Pagar o aluguel", when: Some(When { at: 2026-12-28T09:00:00Z, has_time: true }), repeats: None }'
+
+[[example]]
+say = "me lembre do aniversário da Léa dia 5 de janeiro"
+does = 'CreateReminder { title: "Do aniversário da Léa", when: Some(When { at: 2027-01-05T09:00:00Z, has_time: false }), repeats: None }'
+
+[[example]]
+say = "me lembre de comprar pão depois de amanhã à noite"
+does = 'CreateReminder { title: "Comprar pão", when: Some(When { at: 2026-12-27T20:00:00Z, has_time: true }), repeats: None }'
+
+[[example]]
+say = "agende uma reunião com o Pedro na sexta às quatro e meia"
+does = 'CreateEvent { title: "Reunião com o Pedro", start: 2027-01-01T16:30:00Z, end: 2027-01-01T17:30:00Z, repeats: None }'
+
+[[example]]
+say = "marque um almoço com a Júlia amanhã ao meio-dia"
+does = 'CreateEvent { title: "Almoço com a Júlia", start: 2026-12-26T12:00:00Z, end: 2026-12-26T13:00:00Z, repeats: None }'
+
+[[example]]
+say = "agende uma reunião de 2 horas amanhã às quinze para as 5 da tarde"
+does = 'CreateEvent { title: "Reunião", start: 2026-12-26T16:45:00Z, end: 2026-12-26T18:45:00Z, repeats: None }'
+
+[[example]]
+say = "timer de 10 minutos"
+does = 'StartTimer { minutes: 10 }'
+
+[[example]]
+say = "temporizador de meia hora"
+does = 'StartTimer { minutes: 25 }'
+
+[[example]]
+say = "inicie um pomodoro"
+does = 'StartTimer { minutes: 25 }'
+
+[[example]]
+say = "cancele o timer"
+does = 'StopTimer'
+
+[[example]]
+say = "fique acordado até às 18h"
+does = 'StartAwake { span: UntilMinute(1080) }'
+
+[[example]]
+say = "não deixe o mac dormir por 2 horas"
+does = 'StartAwake { span: Minutes(120) }'
+
+[[example]]
+say = "pode dormir"
+does = 'StopAwake'
+
+[[example]]
+say = "pausa"
+does = 'Music { action: Pause }'
+
+[[example]]
+say = "próxima música"
+does = 'Music { action: Next }'
+
+[[example]]
+say = "música anterior"
+does = 'Music { action: Previous }'
+
+[[example]]
+say = "toque música"
+does = 'Music { action: Play }'
+
+[[example]]
+say = "o que tenho hoje"
+does = 'ShowDay'
+
+[[example]]
+say = "o que você pode fazer"
+does = 'Help'
+
+[[example]]
+say = "abra o Spotify"
+does = 'System { tool: OpenApp { name: "Spotify", role: None } }'
+
+[[example]]
+say = "abra github.com"
+does = 'System { tool: OpenSite { address: "github.com" } }'
+
+[[example]]
+say = "abra meu e-mail"
+does = 'System { tool: OpenApp { name: "meu e-mail", role: Some(Mail) } }'
+
+[[example]]
+say = "feche o Safari"
+does = 'System { tool: QuitApp { name: "Safari", role: None } }'
+
+[[example]]
+say = "pesquise receita de pão de queijo no YouTube"
+does = 'System { tool: Search { place: YouTube, query: "receita de pão de queijo" } }'
+
+[[example]]
+say = "procure o arquivo contrato"
+does = 'System { tool: Search { place: Files, query: "contrato" } }'
+
+[[example]]
+say = "como chego na Avenida Paulista"
+does = 'System { tool: Search { place: Maps, query: "Avenida Paulista" } }'
+
+[[example]]
+say = "aumente o volume"
+does = 'System { tool: ChangeVolume { points: 12 } }'
+
+[[example]]
+say = "volume em 30%"
+does = 'System { tool: SetVolume { percent: 30 } }'
+
+[[example]]
+say = "abaixe o Spotify para 30%"
+does = 'SetAppVolume { name: "Spotify", change: Set { percent: 30 } }'
+
+[[example]]
+say = "silencie o Spotify"
+does = 'SetAppVolume { name: "Spotify", change: Set { percent: 0 } }'
+
+[[example]]
+say = "tire o som"
+does = 'System { tool: Mute { on: true } }'
+
+[[example]]
+say = "ative o som"
+does = 'System { tool: Mute { on: false } }'
+
+[[example]]
+say = "silencie o microfone"
+does = 'System { tool: MuteMicrophone { on: true } }'
+
+[[example]]
+say = "saia da chamada"
+does = 'Call { action: Leave }'
+
+[[example]]
+say = "desligue o wifi"
+does = 'System { tool: SetWifi { on: false } }'
+
+[[example]]
+say = "ligue o bluetooth"
+does = 'System { tool: OpenBluetooth }'
+
+[[example]]
+say = "modo escuro"
+does = 'System { tool: SetAppearance { look: Dark } }'
+
+[[example]]
+say = "modo claro"
+does = 'System { tool: SetAppearance { look: Light } }'
+
+[[example]]
+say = "tire um print"
+does = 'System { tool: Screenshot }'
+
+[[example]]
+say = "grave a tela"
+does = 'System { tool: RecordScreen { on: true } }'
+
+[[example]]
+say = "pare de gravar"
+does = 'System { tool: RecordScreen { on: false } }'
+
+[[example]]
+say = "copie o texto da tela"
+does = 'System { tool: ReadScreen }'
+
+[[example]]
+say = "escolha uma cor"
+does = 'System { tool: PickColor }'
+
+[[example]]
+say = "desligue a tela"
+does = 'System { tool: SleepDisplay }'
+
+[[example]]
+say = "anote comprar leite"
+does = 'System { tool: CreateNote { text: "Comprar leite" } }'
+
+[[example]]
+say = "escreva um e-mail dizendo que chego tarde"
+does = 'System { tool: DraftMail { text: "Chego tarde" } }'
+
+[[example]]
+say = "execute o atalho Bom dia"
+does = 'System { tool: RunShortcut { name: "Bom dia" } }'
+
+[[example]]
+say = "quanto é 20 vezes 3"
+does = 'Show { text: "60" }'
+
+[[example]]
+say = "quanto é 15% de 80"
+does = 'Show { text: "12" }'
+
+[[example]]
+say = "10 km em milhas"
+does = 'Show { text: "6.213712 mi" }'
+
+[[example]]
+say = "resuma o que eu copiei"
+does = 'AskAboutClipboard'
+
+[[example]]
+say = "o que eu copiei"
+does = 'ShowClips'
+
+[[example]]
+say = "tema oceano"
+does = 'SetTheme { theme: Ocean }'
+
+[[example]]
+say = "coloque o widget do relógio"
+does = 'SetWidget { kind: Clock, on: true }'
+
+[[example]]
+say = "remova o widget do relógio"
+does = 'SetWidget { kind: Clock, on: false }'
+
+[[example]]
+say = "papel de parede"
+does = 'ShowDesktop'
+
+[[example]]
+say = "controles rápidos"
+does = 'ShowControls'
+
+[[example]]
+say = "mixer de volume"
+does = 'ShowMixer'
+
+[[example]]
+say = "mostre o chat da live"
+does = 'ShowChat { on: true }'
+
+[[example]]
+say = "comece a transmitir"
+does = 'Studio { action: StartStream }'
+
+[[example]]
+say = "encerre a transmissão"
+does = 'System { tool: QuitApp { name: "transmissão", role: None } }'
+
+[[example]]
+say = "letra da música"
+does = 'ShowLyrics'
+
+[[example]]
+say = "quanta bateria tenho"
+does = 'System { tool: Battery }'
+
+[[example]]
+say = "quanto espaço livre tenho"
+does = 'System { tool: Storage }'
+
+[[example]]
+say = "quanta memória estou usando"
+does = 'System { tool: Load }'
+
+[[example]]
+say = "me lembre de regar as plantas toda segunda às 8"
+does = 'CreateReminder { title: "Regar as plantas", when: Some(When { at: 2026-12-28T08:00:00Z, has_time: true }), repeats: Some(Weekly) }'
