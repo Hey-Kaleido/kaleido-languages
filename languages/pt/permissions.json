@@ -1,5 +1,5 @@
 {
-  "NSAppleEventsUsageDescription": "O Kaleido controla Música e Spotify, salva notas e muda o modo claro ou escuro, só quando você pede.",
+  "NSAppleEventsUsageDescription": "O Kaleido controla Música e Spotify, mostra a capa do que está tocando, salva notas e muda o modo claro ou escuro, só quando você pede.",
   "NSAudioCaptureUsageDescription": "O Kaleido pega o som de um app só para tocá-lo de novo no volume que você escolher. Nada é gravado.",
   "NSCalendarsFullAccessUsageDescription": "O Kaleido mostra suas próximas reuniões e adiciona as que você pedir. Seu calendário nunca sai deste Mac.",
   "NSCameraUsageDescription": "O Kaleido mostra um espelho antes de uma chamada. Nada é gravado.",

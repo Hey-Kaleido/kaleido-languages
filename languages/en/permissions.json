@@ -1,5 +1,5 @@
 {
-  "NSAppleEventsUsageDescription": "Kaleido controls Music and Spotify, saves notes and changes light or dark mode, only when you ask.",
+  "NSAppleEventsUsageDescription": "Kaleido controls Music and Spotify, shows the cover of what plays, saves notes and changes light or dark mode, only when you ask.",
   "NSAudioCaptureUsageDescription": "Kaleido takes the sound of an app only to play it again at the volume you choose. Nothing is recorded.",
   "NSCalendarsFullAccessUsageDescription": "Kaleido shows your next meetings and adds the ones you ask for. Your calendar never leaves this Mac.",
   "NSCameraUsageDescription": "Kaleido shows you a mirror before a call. Nothing is recorded.",

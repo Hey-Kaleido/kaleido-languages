@@ -1,5 +1,5 @@
 {
-  "NSAppleEventsUsageDescription": "仅在你要求时，Kaleido 才会控制“音乐”和 Spotify、保存备忘录并切换浅色或深色模式。",
+  "NSAppleEventsUsageDescription": "仅在你要求时，Kaleido 才会控制“音乐”和 Spotify、显示正在播放内容的封面、保存备忘录并切换浅色或深色模式。",
   "NSAudioCaptureUsageDescription": "Kaleido 仅获取 App 的声音以按你选择的音量重新播放。不会录制任何内容。",
   "NSCalendarsFullAccessUsageDescription": "Kaleido 会显示你接下来的会议，并添加你要求的日程。你的日历不会离开这台 Mac。",
   "NSCameraUsageDescription": "Kaleido 在通话前为你提供镜子预览。不会录制任何内容。",
