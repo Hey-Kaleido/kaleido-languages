@@ -1,0 +1,280 @@
+# What people say, not what Kaleido answers. Write phrases as you would type them: case, accents and
+# punctuation do not matter. Every list belongs to one meaning; add as many ways to say it as you know.
+
+# Frequent little words. They only tell which language a sentence is in.
+common = [
+  "the", "my", "to", "for", "at", "in", "on", "an", "with", "of", "and", "what", "what's", "this", "next", "tomorrow", "today", "tonight",
+  "remind", "schedule", "set", "add", "create", "start", "stop", "cancel", "keep", "minutes", "minute", "hours", "hour", "until",
+]
+# Letters that join the next word with an apostrophe, as in the French "l'heure".
+elisions = []
+# Words left hanging at the end of a title once the date is taken out.
+trailing = ["and", "at", "on", "the", "to", "for", "please", "by"]
+show_day = ["what do I have", "what's on", "what's next", "my day", "my agenda", "my schedule", "my calendar", "my meetings", "my reminders"]
+
+[reminder]
+ask = ["remind me", "reminder", "remember to", "don't let me forget"]
+# Words to skip before the title.
+leading = ["add", "create", "set", "a", "an", "to", "that", "about", "for", "please"]
+
+[event]
+ask = ["schedule", "book", "add", "create", "set up", "put"]
+leading = ["schedule", "book", "add", "create", "set", "up", "put", "a", "an", "the", "event", "new", "please", "for"]
+# With one of these, a sentence is about an event and not about music or sleep.
+nouns = ["meeting", "call", "appointment", "event", "lunch", "dinner", "breakfast"]
+
+[timer]
+nouns = ["timer", "pomodoro", "countdown"]
+cancel = ["cancel", "stop", "remove", "turn off", "end"]
+
+[awake]
+start = ["awake", "don't sleep", "don't let it sleep", "don't fall asleep"]
+stop = ["go to sleep", "let it sleep", "let my mac sleep", "let the mac sleep", "you can sleep", "stop staying awake"]
+until = ["until", "till"]
+
+[music]
+play = ["play music", "play the music", "play some music", "resume", "resume the music"]
+# Only when it is the whole sentence.
+play_alone = ["play"]
+pause = ["pause", "stop the music", "stop music"]
+next = ["next song", "next track", "skip", "skip this song"]
+previous = ["previous song", "previous track", "last song", "go back a song"]
+
+[numbers]
+words = { zero = 0, one = 1, two = 2, three = 3, four = 4, five = 5, six = 6, seven = 7, eight = 8, nine = 9, ten = 10, eleven = 11, twelve = 12, thirteen = 13, fourteen = 14, fifteen = 15, sixteen = 16, seventeen = 17, eighteen = 18, nineteen = 19, twenty = 20, thirty = 30, forty = 40, fifty = 50 }
+# Mean one only before a unit of time: "an hour".
+one = ["a", "an"]
+# Joins tens and units, as in the Spanish "treinta y cinco".
+link = []
+ordinal_endings = ["st", "nd", "rd", "th"]
+
+[lengths]
+minute = ["minute", "minutes", "min", "mins"]
+hour = ["hour", "hours", "hr", "hrs", "h"]
+day = ["day", "days"]
+week = ["week", "weeks"]
+# Minutes of whole expressions.
+whole = { "half an hour" = 30, "half hour" = 30, "a quarter of an hour" = 15, "a couple of hours" = 120 }
+# Minutes that may follow the hours: "two hours and a half".
+after_hours = { "and a half" = 30 }
+# "in 20 minutes" and "for 20 minutes".
+from_now = ["in"]
+lasting = ["for"]
+
+[parts]
+morning = ["in the morning", "this morning"]
+afternoon = ["in the afternoon", "this afternoon"]
+night = ["in the evening", "in the night", "this evening", "at night", "tonight"]
+# Only right after "tomorrow" or a day of the week.
+after_day = { morning = ["morning"], afternoon = ["afternoon"], night = ["evening", "night"] }
+
+[clock]
+lead = ["at", "until", "till", "by", "from"]
+# With these, a number is a time only if it says so: "4 pm", "16:30".
+weak_lead = [""]
+# Minutes since midnight.
+whole = { noon = 720, "at noon" = 720, "until noon" = 720, "till noon" = 720, "by noon" = 720, "from noon" = 720, "at midnight" = 1439, "until midnight" = 1439, "till midnight" = 1439, "by midnight" = 1439 }
+# Minutes to add, said before or after the hour.
+before = { "half past" = 30, "quarter past" = 15, "a quarter past" = 15, "quarter to" = -15, "a quarter to" = -15 }
+after = {}
+# Joins the minutes to the hour, as in the Spanish "las cuatro y veinte".
+link = []
+hour_words = ["o'clock"]
+sharp = ["sharp"]
+
+[days]
+today = ["today"]
+tomorrow = ["tomorrow"]
+after_tomorrow = ["the day after tomorrow", "day after tomorrow"]
+# Before a weekday. Empty text means it may stand alone.
+lead = ["", "on", "next", "this"]
+after_weekday = []
+# Monday first.
+weekdays = [["monday"], ["tuesday"], ["wednesday"], ["thursday"], ["friday"], ["saturday"], ["sunday"]]
+months = [["january"], ["february"], ["march"], ["april"], ["may"], ["june"], ["july"], ["august"], ["september"], ["october"], ["november"], ["december"]]
+dates = ["{month} {day}", "on {month} {day}", "next {month} {day}", "on the {day}", "on the {day} of {month}"]
+
+[repeats]
+# Not "daily" alone: "send the daily report" happens once.
+daily = ["every day", "each day", "every single day"]
+weekdays = ["every weekday", "on weekdays", "monday to friday", "from monday to friday"]
+weekly = ["every week", "each week", "once a week"]
+monthly = ["every month", "each month", "once a month"]
+# "every morning"
+parts = { morning = ["every morning", "each morning"], afternoon = ["every afternoon", "each afternoon"], night = ["every evening", "every night", "each evening", "each night"] }
+# Before a day of the week: "every Monday".
+every = ["every", "each"]
+# Before one of `many`, which already say that it repeats: "on Mondays". Empty text means they may stand alone.
+on = ["", "on"]
+# Joins several days: "Mondays and Fridays".
+and = ["and"]
+many = [["mondays"], ["tuesdays"], ["wednesdays"], ["thursdays"], ["fridays"], ["saturdays"], ["sundays"]]
+
+# Requests for the computer. Unless a comment says otherwise, a phrase may be anywhere in a short sentence.
+[requests]
+# Skipped at the start of any request.
+polite = ["hey", "kaleido", "please", "can", "could", "you"]
+# Skipped around names.
+articles = ["the", "app", "of", "for", "to", "a"]
+ending = ["please"]
+# These sentences belong to the calendar, never to the computer.
+agenda = ["remind me", "schedule"]
+# The whole sentence.
+help = ["what can you do", "help"]
+copied = ["what I copied", "the copied text", "the clipboard", "my clipboard"]
+clips = ["clipboard history", "my clips"]
+# At the start.
+clips_question = ["what did I copy", "what have I copied"]
+microphone = ["mic", "microphone"]
+wifi = ["wifi", "wi fi", "wi-fi"]
+bluetooth = ["bluetooth"]
+turn_on = ["unmute", "on"]
+turn_off = ["mute", "off"]
+call = ["discord", "call"]
+leave_call = ["leave the call", "leave call", "hang up"]
+deafen = ["deafen"]
+undeafen = ["undeafen"]
+load = ["cpu", "ram", "gpu", "graphics card", "processor", "memory usage", "how much memory"]
+listen = ["listen to something", "listen to music", "listen to some music"]
+battery = ["battery"]
+storage = ["free space", "space left", "storage left", "disk space"]
+dark = ["dark mode"]
+light = ["light mode"]
+screen_off = ["turn off the screen", "turn off the display", "turn the screen off"]
+screenshot = ["screenshot"]
+mute = ["mute"]
+unmute = ["unmute", "sound on"]
+screen = ["screen", "display"]
+# At the start, alone or with a word for the screen.
+record = ["record", "start recording", "start a recording"]
+stop_recording = ["stop recording", "stop the recording", "end the recording", "finish the recording"]
+read_screen = [
+  "copy the text on my screen", "copy the text on the screen", "copy the text from the screen", "copy the text in a window", "read the screen",
+  "read my screen", "read the qr", "read the qr code", "scan the qr", "scan the qr code",
+]
+pick_color = ["pick a color", "copy a color", "color picker", "what color is that"]
+go_live = ["go live", "start streaming", "start the stream", "start the live stream"]
+end_stream = ["stop streaming", "stop the stream", "end the stream"]
+lyrics = ["lyrics", "the words of this song"]
+volume = ["volume"]
+up = ["up", "raise", "louder", "increase"]
+down = ["down", "lower", "quieter", "decrease"]
+maximum = ["max", "maximum", "full"]
+# From here to "quit", at the start and followed by a name or a text.
+shortcut = ["run the shortcut", "run shortcut", "shortcut"]
+note = ["create a note", "make a note", "take a note", "new note", "write down", "note"]
+note_leading = ["that", "about", "saying"]
+mail = ["write an email", "draft an email", "new email"]
+mail_leading = ["saying", "that", "says"]
+route = ["how do I get to", "directions to", "take me to"]
+files = ["find the file", "find file", "search files for"]
+search = ["search for", "search", "look up", "google"]
+open = ["open", "launch"]
+# Softer ways to ask for a kind of app.
+want = [
+  "I want to see", "I want to open", "I want to use", "I need to see", "I need to open", "I need", "show me", "show", "check", "go to", "bring up",
+  "pull up",
+]
+quit = ["quit", "close"]
+# Joins the place of a search: "on YouTube".
+place_link = ["on", "in"]
+
+# The volume of one app.
+mixer = ["volume mixer", "mixer", "sound mixer", "app volumes", "volume of my apps", "volume of each app"]
+put = ["set", "put", "turn"]
+put_up = ["up"]
+put_down = ["down"]
+softer = ["turn down", "lower"]
+louder = ["turn up", "raise"]
+# Too vague alone: these need a level.
+move = ["bring"]
+of_volume = ["volume of", "volume for"]
+percent = ["percent"]
+level_link = ["to", "at"]
+# Every sound, or something that is not an app.
+generic_sound = [
+  "mac", "computer", "laptop", "system", "sound", "audio", "volume", "everything", "speakers", "it", "this", "me", "music", "timer", "alarm",
+  "brightness", "discord", "call",
+]
+
+# The island and the desktop.
+chat = ["twitch chat", "stream chat", "my stream chat", "my twitch chat", "chat of my stream"]
+theme = ["theme"]
+hide = ["hide"]
+controls = ["controls", "quick controls", "control center", "my controls"]
+wallpaper = ["wallpaper", "wallpapers", "desktop background"]
+widget = ["widget", "widgets"]
+remove = ["remove", "hide", "delete", "take away"]
+# Sentences that start like this only mention the desktop.
+mentions = ["remind me", "note", "schedule", "write"]
+
+[themes]
+black = ["black"]
+graphite = ["graphite"]
+dusk = ["dusk"]
+ocean = ["ocean"]
+forest = ["forest"]
+orchid = ["orchid"]
+
+[widgets]
+clock = ["clock", "time"]
+day = ["day", "calendar", "reminders"]
+music = ["music"]
+focus = ["timer", "focus"]
+load = ["processor", "memory", "performance"]
+week = ["week"]
+
+[places]
+you_tube = ["youtube"]
+maps = ["maps"]
+web = ["google", "internet", "the web"]
+files = ["my files"]
+
+# Kinds of apps, when nobody says the name of one.
+[apps]
+around = ["the", "my", "a", "an", "app", "please"]
+calendar = ["calendar"]
+browser = ["browser", "web browser", "web", "internet"]
+mail = ["email", "emails", "mail", "inbox"]
+music = ["music", "player", "music player"]
+notes = ["notes"]
+terminal = ["terminal", "console", "command line"]
+files = ["files", "folders", "file explorer", "file manager"]
+messages = ["messages", "texts"]
+maps = ["maps", "map"]
+photos = ["photos", "gallery"]
+reminders = ["reminders", "tasks", "to do list", "todo list"]
+calculator = ["calculator"]
+system_settings = ["settings", "preferences", "system settings"]
+store = ["app store", "store"]
+
+[math]
+ask = ["what is", "what's", "how much is", "calculate", "convert"]
+plus = ["plus"]
+minus = ["minus"]
+times = ["times"]
+divided = ["divided by"]
+percent_of = ["% of", "percent of"]
+# "10 km to miles".
+to = ["to", "in"]
+degrees = ["degrees"]
+
+# Names of each unit. The symbols work in every language.
+[units]
+km = ["kilometer", "kilometers"]
+m = ["meter", "meters"]
+cm = ["centimeter", "centimeters"]
+mm = ["millimeter", "millimeters"]
+mi = ["mile", "miles"]
+yd = ["yard", "yards"]
+ft = ["foot", "feet"]
+in = ["inch", "inches"]
+kg = ["kilo", "kilos", "kilogram", "kilograms"]
+g = ["gram", "grams"]
+lb = ["pound", "pounds"]
+oz = ["ounce", "ounces"]
+l = ["liter", "liters"]
+ml = ["milliliter", "milliliters"]
+gal = ["gallon", "gallons"]
+celsius = ["celsius"]
+fahrenheit = ["fahrenheit"]

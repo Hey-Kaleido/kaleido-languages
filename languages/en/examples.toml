@@ -1,0 +1,272 @@
+# Sentences and what each must do. The clock says Friday, December 25, 2026, 15:00.
+[[example]]
+say = "remind me to call Ana tomorrow at 10 am"
+does = 'CreateReminder { title: "Call Ana", when: Some(When { at: 2026-12-26T10:00:00Z, has_time: true }), repeats: None }'
+
+[[example]]
+say = "remind me to take out the cake in 20 minutes"
+does = 'CreateReminder { title: "Take out the cake", when: Some(When { at: 2026-12-25T15:20:00Z, has_time: true }), repeats: None }'
+
+[[example]]
+say = "remind me to pay the rent monday morning"
+does = 'CreateReminder { title: "Pay the rent", when: Some(When { at: 2026-12-28T09:00:00Z, has_time: true }), repeats: None }'
+
+[[example]]
+say = "remind me about Lea's birthday on January 5"
+does = '''CreateReminder { title: "Lea's birthday", when: Some(When { at: 2027-01-05T09:00:00Z, has_time: false }), repeats: None }'''
+
+[[example]]
+say = "schedule a meeting with Paul friday at 4:30 pm"
+does = 'CreateEvent { title: "Meeting with Paul", start: 2027-01-01T16:30:00Z, end: 2027-01-01T17:30:00Z, repeats: None }'
+
+[[example]]
+say = "schedule lunch with Julie tomorrow at noon"
+does = 'CreateEvent { title: "Lunch with Julie", start: 2026-12-26T12:00:00Z, end: 2026-12-26T13:00:00Z, repeats: None }'
+
+[[example]]
+say = "schedule a call with the team tomorrow at half past 4 for 2 hours"
+does = 'CreateEvent { title: "Call with the team", start: 2026-12-26T16:30:00Z, end: 2026-12-26T18:30:00Z, repeats: None }'
+
+[[example]]
+say = "timer for 10 minutes"
+does = 'StartTimer { minutes: 10 }'
+
+[[example]]
+say = "start a pomodoro"
+does = 'StartTimer { minutes: 25 }'
+
+[[example]]
+say = "cancel the timer"
+does = 'StopTimer'
+
+[[example]]
+say = "stay awake until 6 pm"
+does = 'StartAwake { span: UntilMinute(1080) }'
+
+[[example]]
+say = "don't sleep for 2 hours"
+does = 'StartAwake { span: Minutes(120) }'
+
+[[example]]
+say = "you can sleep"
+does = 'StopAwake'
+
+[[example]]
+say = "pause"
+does = 'Music { action: Pause }'
+
+[[example]]
+say = "next song"
+does = 'Music { action: Next }'
+
+[[example]]
+say = "previous song"
+does = 'Music { action: Previous }'
+
+[[example]]
+say = "play music"
+does = 'Music { action: Play }'
+
+[[example]]
+say = "what do I have today"
+does = 'ShowDay'
+
+[[example]]
+say = "what can you do"
+does = 'Help'
+
+[[example]]
+say = "open Spotify"
+does = 'System { tool: OpenApp { name: "Spotify", role: None } }'
+
+[[example]]
+say = "open github.com"
+does = 'System { tool: OpenSite { address: "github.com" } }'
+
+[[example]]
+say = "show me my email"
+does = 'System { tool: OpenApp { name: "my email", role: Some(Mail) } }'
+
+[[example]]
+say = "quit Safari"
+does = 'System { tool: QuitApp { name: "Safari", role: None } }'
+
+[[example]]
+say = "search for crepe recipes on YouTube"
+does = 'System { tool: Search { place: YouTube, query: "crepe recipes" } }'
+
+[[example]]
+say = "find the file contract"
+does = 'System { tool: Search { place: Files, query: "contract" } }'
+
+[[example]]
+say = "how do I get to Central Park"
+does = 'System { tool: Search { place: Maps, query: "Central Park" } }'
+
+[[example]]
+say = "turn up the volume"
+does = 'System { tool: ChangeVolume { points: 12 } }'
+
+[[example]]
+say = "set the volume to 30"
+does = 'System { tool: SetVolume { percent: 30 } }'
+
+[[example]]
+say = "set Spotify to 30%"
+does = 'SetAppVolume { name: "Spotify", change: Set { percent: 30 } }'
+
+[[example]]
+say = "mute Spotify"
+does = 'SetAppVolume { name: "Spotify", change: Set { percent: 0 } }'
+
+[[example]]
+say = "mute"
+does = 'System { tool: Mute { on: true } }'
+
+[[example]]
+say = "unmute"
+does = 'System { tool: Mute { on: false } }'
+
+[[example]]
+say = "mute the microphone"
+does = 'System { tool: MuteMicrophone { on: true } }'
+
+[[example]]
+say = "hang up"
+does = 'Call { action: Leave }'
+
+[[example]]
+say = "mute me on discord"
+does = 'Call { action: Mute }'
+
+[[example]]
+say = "turn off the wifi"
+does = 'System { tool: SetWifi { on: false } }'
+
+[[example]]
+say = "turn on bluetooth"
+does = 'System { tool: OpenBluetooth }'
+
+[[example]]
+say = "dark mode"
+does = 'System { tool: SetAppearance { look: Dark } }'
+
+[[example]]
+say = "light mode"
+does = 'System { tool: SetAppearance { look: Light } }'
+
+[[example]]
+say = "take a screenshot"
+does = 'System { tool: Screenshot }'
+
+[[example]]
+say = "record the screen"
+does = 'System { tool: RecordScreen { on: true } }'
+
+[[example]]
+say = "stop recording"
+does = 'System { tool: RecordScreen { on: false } }'
+
+[[example]]
+say = "copy the text on my screen"
+does = 'System { tool: ReadScreen }'
+
+[[example]]
+say = "pick a color"
+does = 'System { tool: PickColor }'
+
+[[example]]
+say = "turn off the screen"
+does = 'System { tool: SleepDisplay }'
+
+[[example]]
+say = "write down buy milk"
+does = 'System { tool: CreateNote { text: "Buy milk" } }'
+
+[[example]]
+say = "write an email saying that I'll be late"
+does = '''System { tool: DraftMail { text: "I'll be late" } }'''
+
+[[example]]
+say = "run the shortcut Good morning"
+does = 'System { tool: RunShortcut { name: "Good morning" } }'
+
+[[example]]
+say = "what is 20 times 3"
+does = 'Show { text: "60" }'
+
+[[example]]
+say = "what is 15% of 80"
+does = 'Show { text: "12" }'
+
+[[example]]
+say = "10 km to miles"
+does = 'Show { text: "6.213712 mi" }'
+
+[[example]]
+say = "summarize what I copied"
+does = 'AskAboutClipboard'
+
+[[example]]
+say = "what did I copy"
+does = 'ShowClips'
+
+[[example]]
+say = "ocean theme"
+does = 'SetTheme { theme: Ocean }'
+
+[[example]]
+say = "add the clock widget"
+does = 'SetWidget { kind: Clock, on: true }'
+
+[[example]]
+say = "remove the clock widget"
+does = 'SetWidget { kind: Clock, on: false }'
+
+[[example]]
+say = "wallpaper"
+does = 'ShowDesktop'
+
+[[example]]
+say = "quick controls"
+does = 'ShowControls'
+
+[[example]]
+say = "volume mixer"
+does = 'ShowMixer'
+
+[[example]]
+say = "show the stream chat"
+does = 'ShowChat { on: true }'
+
+[[example]]
+say = "go live"
+does = 'Studio { action: StartStream }'
+
+[[example]]
+say = "stop the stream"
+does = 'Studio { action: StopStream }'
+
+[[example]]
+say = "show the lyrics"
+does = 'ShowLyrics'
+
+[[example]]
+say = "how much battery do I have"
+does = 'System { tool: Battery }'
+
+[[example]]
+say = "how much free space"
+does = 'System { tool: Storage }'
+
+[[example]]
+say = "how much memory am I using"
+does = 'System { tool: Load }'
+
+[[example]]
+say = "remind me to drink water every day at 5 pm"
+does = 'CreateReminder { title: "Drink water", when: Some(When { at: 2026-12-25T17:00:00Z, has_time: true }), repeats: Some(Daily) }'
+
+[[example]]
+say = "remind me to water the plants on mondays"
+does = 'CreateReminder { title: "Water the plants", when: Some(When { at: 2026-12-28T09:00:00Z, has_time: false }), repeats: Some(Weekly) }'

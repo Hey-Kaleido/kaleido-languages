@@ -1,0 +1,5 @@
+name = "English"
+# Order in which languages are tried when a sentence could belong to several.
+rank = 2
+# True while nobody who speaks it has read the whole folder.
+draft = false
