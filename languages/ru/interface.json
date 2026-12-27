@@ -118,6 +118,7 @@
   "Could not listen. %@": "Не удалось услышать. %@",
   "Could not reach the provider. Check your connection.": "Не удалось связаться с провайдером. Проверь подключение.",
   "Could not record. %@": "Не удалось записать. %@",
+  "Counting to %@ would take me about %@. It starts like this: %@… and so on.": "Счёт до %1$@ занял бы примерно %2$@. Начинается так: %3$@… и так далее.",
   "Create an application in Discord": "Создать приложение в Discord",
   "Dark mode": "Тёмная тема",
   "Dark mode, screen and screenshots": "Тёмная тема, экран и снимки экрана",

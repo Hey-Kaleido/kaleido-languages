@@ -114,6 +114,7 @@
   "Could not listen. %@": "No se pudo escuchar. %@",
   "Could not reach the provider. Check your connection.": "No se pudo contactar al proveedor. Revisa tu conexión.",
   "Could not record. %@": "No se pudo grabar. %@",
+  "Counting to %@ would take me about %@. It starts like this: %@… and so on.": "Contar hasta %1$@ me llevaría unos %2$@. Empieza así: %3$@… y así sucesivamente.",
   "Create an application in Discord": "Crea una aplicación en Discord",
   "Dark mode": "Modo oscuro",
   "Dark mode, screen and screenshots": "Modo oscuro, pantalla y capturas",

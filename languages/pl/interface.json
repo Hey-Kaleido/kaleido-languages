@@ -118,6 +118,7 @@
   "Could not listen. %@": "Nie udało się nasłuchiwać. %@",
   "Could not reach the provider. Check your connection.": "Nie można połączyć się z dostawcą. Sprawdź połączenie.",
   "Could not record. %@": "Nie udało się nagrać. %@",
+  "Counting to %@ would take me about %@. It starts like this: %@… and so on.": "Liczenie do %1$@ zajęłoby mi około %2$@. Zaczyna się tak: %3$@… i tak dalej.",
   "Create an application in Discord": "Utwórz aplikację w Discord",
   "Dark mode": "Tryb ciemny",
   "Dark mode, screen and screenshots": "Tryb ciemny, ekran i zrzuty ekranu",

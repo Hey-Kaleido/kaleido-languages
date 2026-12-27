@@ -114,6 +114,7 @@
   "Could not listen. %@": "Dinlenemedi. %@",
   "Could not reach the provider. Check your connection.": "Sağlayıcıya ulaşılamadı. Bağlantını kontrol et.",
   "Could not record. %@": "Kaydedilemedi. %@",
+  "Counting to %@ would take me about %@. It starts like this: %@… and so on.": "%1$@ sayısına kadar saymak yaklaşık %2$@ sürer. Şöyle başlıyor: %3$@… ve böyle devam eder.",
   "Create an application in Discord": "Discord'da uygulama oluştur",
   "Dark mode": "Koyu mod",
   "Dark mode, screen and screenshots": "Koyu mod, ekran ve ekran görüntüleri",

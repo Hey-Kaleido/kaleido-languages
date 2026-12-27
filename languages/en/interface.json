@@ -117,6 +117,7 @@
   "Could not listen. %@": "Could not listen. %@",
   "Could not reach the provider. Check your connection.": "Could not reach the provider. Check your connection.",
   "Could not record. %@": "Could not record. %@",
+  "Counting to %@ would take me about %@. It starts like this: %@… and so on.": "Counting to %1$@ would take me about %2$@. It starts like this: %3$@… and so on.",
   "Create an application in Discord": "Create an application in Discord",
   "Dark mode": "Dark mode",
   "Dark mode, screen and screenshots": "Dark mode, screen and screenshots",

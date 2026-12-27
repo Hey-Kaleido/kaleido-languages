@@ -112,6 +112,7 @@
   "Could not listen. %@": "들을 수 없어요. %@",
   "Could not reach the provider. Check your connection.": "공급자에 연결할 수 없어요. 연결을 확인하세요.",
   "Could not record. %@": "녹음할 수 없어요. %@",
+  "Counting to %@ would take me about %@. It starts like this: %@… and so on.": "%1$@까지 세려면 약 %2$@ 걸려요. 이렇게 시작해요: %3$@… 이런 식으로 계속돼요.",
   "Create an application in Discord": "Discord에서 애플리케이션 만들기",
   "Dark mode": "다크 모드",
   "Dark mode, screen and screenshots": "다크 모드, 화면 및 스크린샷",

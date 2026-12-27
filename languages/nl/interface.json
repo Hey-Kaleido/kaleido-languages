@@ -114,6 +114,7 @@
   "Could not listen. %@": "Kon niet luisteren. %@",
   "Could not reach the provider. Check your connection.": "Kon de provider niet bereiken. Controleer je verbinding.",
   "Could not record. %@": "Kon niet opnemen. %@",
+  "Counting to %@ would take me about %@. It starts like this: %@… and so on.": "Tot %1$@ tellen zou me ongeveer %2$@ kosten. Het begint zo: %3$@… enzovoort.",
   "Create an application in Discord": "Maak een applicatie aan in Discord",
   "Dark mode": "Donkere modus",
   "Dark mode, screen and screenshots": "Donkere modus, scherm en schermafbeeldingen",

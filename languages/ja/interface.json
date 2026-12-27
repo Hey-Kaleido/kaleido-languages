@@ -112,6 +112,7 @@
   "Could not listen. %@": "聞き取れませんでした。%@",
   "Could not reach the provider. Check your connection.": "プロバイダに接続できませんでした。通信状況を確認してください。",
   "Could not record. %@": "録音できませんでした。%@",
+  "Counting to %@ would take me about %@. It starts like this: %@… and so on.": "%1$@まで数えると、だいたい%2$@かかります。最初はこうです：%3$@…と続きます。",
   "Create an application in Discord": "Discordでアプリケーションを作成",
   "Dark mode": "ダークモード",
   "Dark mode, screen and screenshots": "ダークモード、画面、スクリーンショット",

@@ -112,6 +112,7 @@
   "Could not listen. %@": "无法聆听。%@",
   "Could not reach the provider. Check your connection.": "无法连接服务商，请检查网络。",
   "Could not record. %@": "无法录制。%@",
+  "Counting to %@ would take me about %@. It starts like this: %@… and so on.": "数到 %1$@ 大约需要 %2$@。开头是这样的：%3$@……以此类推。",
   "Create an application in Discord": "在 Discord 中创建应用",
   "Dark mode": "深色模式",
   "Dark mode, screen and screenshots": "深色模式、屏幕与截屏",
