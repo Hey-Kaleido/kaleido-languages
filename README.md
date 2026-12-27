@@ -8,6 +8,15 @@ The languages and voices of [Kaleido](https://github.com/Hey-Kaleido/kaleido), a
 | English | `languages/en` | Complete |
 | Português (Brasil) | `languages/pt` | Complete, needs a review by someone who speaks it |
 | Français | `languages/fr` | Complete, needs a review by someone who speaks it |
+| Deutsch | `languages/de` | Interface only, a machine draft that needs a review |
+| Italiano | `languages/it` | Interface only, a machine draft that needs a review |
+| Nederlands | `languages/nl` | Interface only, a machine draft that needs a review |
+| Polski | `languages/pl` | Interface only, a machine draft that needs a review |
+| Türkçe | `languages/tr` | Interface only, a machine draft that needs a review |
+| Русский | `languages/ru` | Interface only, a machine draft that needs a review |
+| 日本語 | `languages/ja` | Interface only, a machine draft that needs a review |
+| 한국어 | `languages/ko` | Interface only, a machine draft that needs a review |
+| 简体中文 | `languages/zh-Hans` | Interface only, a machine draft that needs a review |
 
 ## What a language is
 
@@ -28,8 +37,8 @@ flowchart LR
 | File | What it holds |
 | --- | --- |
 | `language.toml` | Its own name, its order, and whether it is a draft |
-| `commands.toml` | Ways to ask for each thing, and words for time, numbers and units |
-| `examples.toml` | Sentences, each with the command it must produce |
+| `commands.toml` | Optional. Ways to ask for each thing, and words for time, numbers and units |
+| `examples.toml` | Goes with `commands.toml`. Sentences, each with the command it must produce |
 | `interface.json` | Every text of the app. The key is the English text |
 | `permissions.json` | Why Kaleido asks for the calendar, the microphone and so on |
 
