@@ -1,0 +1,8 @@
+{
+  "NSAppleEventsUsageDescription": "Kaleido는 요청할 때만 음악과 Spotify를 제어하고, 메모를 저장하며, 라이트 또는 다크 모드를 바꿔요.",
+  "NSAudioCaptureUsageDescription": "Kaleido는 선택한 음량으로 다시 재생할 때만 앱 소리를 가져와요. 아무것도 녹음하지 않아요.",
+  "NSCalendarsFullAccessUsageDescription": "Kaleido가 다음 회의를 보여주고 요청한 회의를 추가해요. 캘린더는 이 Mac 밖으로 나가지 않아요.",
+  "NSCameraUsageDescription": "Kaleido가 통화 전에 거울 화면을 보여줘요. 아무것도 녹화하지 않아요.",
+  "NSMicrophoneUsageDescription": "Kaleido는 받아쓰기할 때만 들어요. 음성은 이 Mac에서 텍스트로 변환돼요.",
+  "NSRemindersFullAccessUsageDescription": "Kaleido가 할 일을 보여주고 요청한 내용을 저장해요. 미리 알림은 이 Mac 밖으로 나가지 않아요."
+}

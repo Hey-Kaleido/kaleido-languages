@@ -1,0 +1,8 @@
+{
+  "NSAppleEventsUsageDescription": "Kaleido управляет Музыкой и Spotify, сохраняет заметки и переключает светлую или тёмную тему, только когда ты попросишь.",
+  "NSAudioCaptureUsageDescription": "Kaleido берёт звук приложения, только чтобы воспроизвести его на выбранной громкости. Ничего не записывается.",
+  "NSCalendarsFullAccessUsageDescription": "Kaleido показывает ближайшие встречи и добавляет новые по твоей просьбе. Твой календарь никогда не покидает этот Mac.",
+  "NSCameraUsageDescription": "Kaleido показывает зеркало перед звонком. Ничего не записывается.",
+  "NSMicrophoneUsageDescription": "Kaleido слушает, только пока ты диктуешь. Речь расшифровывается на этом Mac.",
+  "NSRemindersFullAccessUsageDescription": "Kaleido показывает твои дела и сохраняет то, что ты попросишь. Твои напоминания никогда не покидают этот Mac."
+}

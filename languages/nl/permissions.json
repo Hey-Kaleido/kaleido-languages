@@ -1,0 +1,8 @@
+{
+  "NSAppleEventsUsageDescription": "Kaleido bedient Muziek en Spotify, bewaart notities en schakelt tussen lichte en donkere modus, alleen als je het vraagt.",
+  "NSAudioCaptureUsageDescription": "Kaleido gebruikt het geluid van een app alleen om het opnieuw af te spelen op het volume dat je kiest. Er wordt niets opgenomen.",
+  "NSCalendarsFullAccessUsageDescription": "Kaleido toont je komende vergaderingen en voegt toe waar je om vraagt. Je agenda verlaat deze Mac nooit.",
+  "NSCameraUsageDescription": "Kaleido toont je een spiegel vóór een gesprek. Er wordt niets opgenomen.",
+  "NSMicrophoneUsageDescription": "Kaleido luistert alleen terwijl je dicteert. Spraak wordt op deze Mac getranscribeerd.",
+  "NSRemindersFullAccessUsageDescription": "Kaleido toont wat je moet doen en bewaart wat je vraagt. Je herinneringen verlaten deze Mac nooit."
+}

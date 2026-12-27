@@ -292,6 +292,7 @@
   "Off": "Désactivé",
   "On": "Activé",
   "Only built-in commands": "Commandes intégrées seulement",
+  "Only the interface is translated. Write your requests in %@.": "Seule l’interface est traduite. Écrivez vos demandes en %@.",
   "Open": "Ouvrir",
   "Open a player first.": "Ouvrez d’abord un lecteur.",
   "Open and close apps": "Ouvrir et fermer des apps",

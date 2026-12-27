@@ -1,0 +1,8 @@
+{
+  "NSAppleEventsUsageDescription": "Kaleido steruje Muzyką i Spotify, zapisuje notatki i przełącza tryb jasny lub ciemny, tylko gdy o to poprosisz.",
+  "NSAudioCaptureUsageDescription": "Kaleido pobiera dźwięk aplikacji tylko po to, by odtworzyć go z wybraną głośnością. Nic nie jest nagrywane.",
+  "NSCalendarsFullAccessUsageDescription": "Kaleido pokazuje Twoje kolejne spotkania i dodaje te, o które poprosisz. Twój kalendarz nigdy nie opuszcza tego Maca.",
+  "NSCameraUsageDescription": "Kaleido pokazuje Ci lusterko przed rozmową. Nic nie jest nagrywane.",
+  "NSMicrophoneUsageDescription": "Kaleido słucha tylko wtedy, gdy dyktujesz. Mowa jest transkrybowana na tym Macu.",
+  "NSRemindersFullAccessUsageDescription": "Kaleido pokazuje, co masz do zrobienia, i zapisuje to, o co poprosisz. Twoje przypomnienia nigdy nie opuszczają tego Maca."
+}

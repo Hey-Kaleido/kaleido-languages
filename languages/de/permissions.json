@@ -1,0 +1,8 @@
+{
+  "NSAppleEventsUsageDescription": "Kaleido steuert Musik und Spotify, speichert Notizen und wechselt zwischen Hell- und Dunkelmodus – nur auf deinen Wunsch.",
+  "NSAudioCaptureUsageDescription": "Kaleido übernimmt den Ton einer App nur, um ihn in deiner gewünschten Lautstärke wiederzugeben. Nichts wird aufgenommen.",
+  "NSCalendarsFullAccessUsageDescription": "Kaleido zeigt deine nächsten Termine und fügt neue auf deinen Wunsch hinzu. Dein Kalender verlässt diesen Mac nie.",
+  "NSCameraUsageDescription": "Kaleido zeigt dir vor einem Anruf ein Spiegelbild. Nichts wird aufgenommen.",
+  "NSMicrophoneUsageDescription": "Kaleido hört nur zu, während du diktierst. Sprache wird auf diesem Mac transkribiert.",
+  "NSRemindersFullAccessUsageDescription": "Kaleido zeigt deine Aufgaben und speichert, worum du bittest. Deine Erinnerungen verlassen diesen Mac nie."
+}

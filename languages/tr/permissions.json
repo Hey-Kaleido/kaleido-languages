@@ -1,0 +1,8 @@
+{
+  "NSAppleEventsUsageDescription": "Kaleido, yalnızca sen istediğinde Müzik ve Spotify'ı kontrol eder, not kaydeder ve açık veya koyu modu değiştirir.",
+  "NSAudioCaptureUsageDescription": "Kaleido, bir uygulamanın sesini yalnızca seçtiğin ses düzeyinde yeniden çalmak için alır. Hiçbir şey kaydedilmez.",
+  "NSCalendarsFullAccessUsageDescription": "Kaleido sıradaki toplantılarını gösterir ve istediklerini ekler. Takvimin asla bu Mac'ten çıkmaz.",
+  "NSCameraUsageDescription": "Kaleido, arama öncesinde sana ayna gösterir. Hiçbir şey kaydedilmez.",
+  "NSMicrophoneUsageDescription": "Kaleido yalnızca dikte ederken dinler. Konuşma bu Mac'te yazıya dökülür.",
+  "NSRemindersFullAccessUsageDescription": "Kaleido yapacaklarını gösterir ve istediklerini kaydeder. Anımsatıcıların asla bu Mac'ten çıkmaz."
+}
