@@ -41,4 +41,4 @@ The last command prints an entry for `examples.toml`. Its clock always says Frid
 
 ## Pull requests
 
-One language or one idea each. Say whether you speak the language. Text from a translator, human or not, is welcome as a draft: leave `draft = true` until someone who speaks it has read it all.
+Run `cargo test -p kaleido-domain -p kaleido-voice` as above before you open one: nothing runs on GitHub. One language or one idea each. Say whether you speak the language. Text from a translator, human or not, is welcome as a draft: leave `draft = true` until someone who speaks it has read it all.
