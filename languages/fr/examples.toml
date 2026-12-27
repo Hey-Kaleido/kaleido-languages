@@ -282,3 +282,7 @@ does = 'System { tool: Load }'
 [[example]]
 say = "rappelle-moi de sortir les poubelles tous les mardis à 20h"
 does = 'CreateReminder { title: "Sortir les poubelles", when: Some(When { at: 2026-12-29T20:00:00Z, has_time: true }), repeats: Some(Weekly) }'
+
+[[example]]
+say = "compte jusqu'à dix"
+does = 'Count { from: 1, to: 10 }'

@@ -270,3 +270,7 @@ does = 'CreateReminder { title: "Drink water", when: Some(When { at: 2026-12-25T
 [[example]]
 say = "remind me to water the plants on mondays"
 does = 'CreateReminder { title: "Water the plants", when: Some(When { at: 2026-12-28T09:00:00Z, has_time: false }), repeats: Some(Weekly) }'
+
+[[example]]
+say = "count from 1 to 1,000,000"
+does = 'Count { from: 1, to: 1000000 }'

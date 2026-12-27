@@ -270,3 +270,7 @@ does = 'CreateReminder { title: "Tomar agua", when: Some(When { at: 2026-12-26T0
 [[example]]
 say = "agenda junta con Ana los martes a las 4"
 does = 'CreateEvent { title: "Junta con Ana", start: 2026-12-29T16:00:00Z, end: 2026-12-29T17:00:00Z, repeats: Some(Weekly) }'
+
+[[example]]
+say = "cuéntame de 1 al 1.000.000"
+does = 'Count { from: 1, to: 1000000 }'

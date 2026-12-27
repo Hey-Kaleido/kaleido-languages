@@ -207,6 +207,11 @@ widget = ["widget", "widgets"]
 remove = ["remove", "hide", "delete", "take away"]
 # Sentences that start like this only mention the desktop.
 mentions = ["remind me", "note", "schedule", "write"]
+# Counting out loud: "count from 1 to 100". The word for a million goes after a number.
+count = ["count", "count out loud", "count for me", "tell me the numbers"]
+count_from = ["from"]
+count_to = ["to", "up to", "until"]
+million = ["million"]
 
 [themes]
 black = ["black"]

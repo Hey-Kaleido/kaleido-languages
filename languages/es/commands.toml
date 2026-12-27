@@ -179,6 +179,10 @@ wallpaper = ["fondo de pantalla", "fondos de pantalla", "fondo de escritorio", "
 widget = ["widget", "widgets"]
 remove = ["quita", "quitar", "quítame", "oculta", "esconde", "elimina", "borra"]
 mentions = ["anota", "apunta", "nota", "recuérdame", "agenda", "escribe"]
+count = ["cuenta", "cuéntame", "cuenta en voz alta", "cuéntame los números", "dime los números"]
+count_from = ["del", "de", "desde", "desde el"]
+count_to = ["al", "a", "hasta", "hasta el"]
+million = ["millón", "millones"]
 
 [themes]
 black = ["negro"]
