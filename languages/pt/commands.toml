@@ -29,6 +29,12 @@ stop = ["pode dormir", "deixe dormir", "deixa dormir", "deixe o mac dormir", "de
 until = ["até"]
 
 [music]
+shuffle = ["modo aleatório", "aleatório", "ordem aleatória", "embaralha as músicas", "embaralhe as músicas"]
+in_order = ["desativa o aleatório", "desative o aleatório", "desliga o aleatório", "desligue o aleatório", "tira o aleatório"]
+repeat = ["ativa a repetição", "ative a repetição", "repete a playlist", "repita a playlist", "repete o álbum", "repita o álbum"]
+play_once = ["desativa a repetição", "desative a repetição", "para de repetir", "pare de repetir"]
+favorite = ["gosto dessa música", "gostei dessa música", "adoro essa música", "curte essa música", "favorite essa música"]
+name_song = ["que música é essa", "que música é esta", "que música está tocando", "o que está tocando", "qual é o nome dessa música", "quem canta"]
 # What starts a request for music by its name.
 named = [
   "toque", "toca", "tocar", "reproduza", "toque a música", "toca a música",
@@ -111,6 +117,26 @@ many = [
 ]
 
 [requests]
+# Words between two requests in one sentence.
+then = ["e", "depois", "também", "então"]
+browser_link = ["em", "no", "na", "do", "da", "com"]
+new_tab = ["nova aba", "nova guia", "abre uma aba", "abra uma aba", "abre uma nova aba", "abra uma nova aba"]
+private_window = [
+  "janela privada", "janela anônima", "abre uma janela anônima", "abra uma janela anônima", "nova janela anônima",
+  "nova janela privada",
+]
+close_tab = ["fecha a aba", "feche a aba", "fecha esta aba", "feche esta aba", "fecha essa aba", "feche essa aba"]
+reload = ["recarrega a página", "recarregue a página", "atualiza a página", "atualize a página"]
+page_back = ["página anterior", "volta para a página anterior", "volte para a página anterior"]
+page_forward = ["próxima página", "página seguinte", "vá para a próxima página"]
+find_tab = [
+  "vá para a aba do", "vá para a aba da", "vá para a aba de", "vá para a aba", "vai para a aba do",
+  "vai para a aba", "procura a aba do", "procura a aba", "procure a aba",
+]
+copy_address = [
+  "copia o link da página", "copie o link da página", "copia o link desta página", "copie o link desta página", "copia o endereço da página",
+  "copie o endereço da página",
+]
 polite = ["oi", "olá", "ei", "kaleido", "por favor", "você", "pode", "poderia"]
 articles = ["o", "a", "os", "as", "app", "aplicativo", "de", "do", "da"]
 ending = ["por favor"]

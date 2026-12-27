@@ -61,19 +61,19 @@ does = 'StopAwake'
 
 [[example]]
 say = "pausa"
-does = 'Music { action: Pause }'
+does = 'Music { action: Pause, service: None }'
 
 [[example]]
 say = "próxima música"
-does = 'Music { action: Next }'
+does = 'Music { action: Next, service: None }'
 
 [[example]]
 say = "música anterior"
-does = 'Music { action: Previous }'
+does = 'Music { action: Previous, service: None }'
 
 [[example]]
 say = "toque música"
-does = 'Music { action: Play }'
+does = 'Music { action: Play, service: None }'
 
 [[example]]
 say = "toque a playlist Treino"
@@ -282,3 +282,47 @@ does = 'CreateReminder { title: "Regar as plantas", when: Some(When { at: 2026-1
 [[example]]
 say = "conte até 1 milhão"
 does = 'Count { from: 1, to: 1000000 }'
+
+[[example]]
+say = "modo aleatório no Spotify"
+does = 'Music { action: Shuffle, service: Some(Spotify) }'
+
+[[example]]
+say = "que música é essa"
+does = 'NameSong'
+
+[[example]]
+say = "gosto dessa música"
+does = 'Music { action: Favorite, service: None }'
+
+[[example]]
+say = "ativa a repetição"
+does = 'Music { action: Repeat, service: None }'
+
+[[example]]
+say = "abra uma nova aba no Chrome"
+does = 'Browser { action: NewTab, browser: Some(Chrome) }'
+
+[[example]]
+say = "feche esta aba"
+does = 'Browser { action: CloseTab, browser: None }'
+
+[[example]]
+say = "copie o link desta página"
+does = 'Browser { action: CopyAddress, browser: None }'
+
+[[example]]
+say = "vá para a aba do Gmail"
+does = 'Browser { action: FindTab { name: "Gmail" }, browser: None }'
+
+[[example]]
+say = "recarregue a página"
+does = 'Browser { action: Reload, browser: None }'
+
+[[example]]
+say = "página anterior"
+does = 'Browser { action: Back, browser: None }'
+
+[[example]]
+say = "abra uma janela anônima no Chrome"
+does = 'Browser { action: PrivateWindow, browser: Some(Chrome) }'

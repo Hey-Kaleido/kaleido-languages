@@ -28,6 +28,20 @@ stop = ["deja dormir", "puedes dormir", "ya duérmete", "duérmete", "deja de es
 until = ["hasta"]
 
 [music]
+shuffle = ["modo aleatorio", "aleatorio", "orden aleatorio", "mezcla las canciones"]
+in_order = [
+  "quita el aleatorio", "quita el modo aleatorio", "desactiva el aleatorio", "desactiva el modo aleatorio", "apaga el aleatorio",
+  "sin aleatorio",
+]
+repeat = ["activa la repetición", "repite la playlist", "repite la lista", "repite el álbum", "repite la música"]
+play_once = ["quita la repetición", "desactiva la repetición", "deja de repetir"]
+favorite = [
+  "me gusta esta canción", "me encanta esta canción", "guarda esta canción", "agrega esta canción a favoritos", "marca esta canción como favorita",
+]
+name_song = [
+  "qué canción es", "qué canción es esta", "qué canción suena", "qué está sonando", "qué suena",
+  "cómo se llama esta canción", "quién canta",
+]
 # What starts a request for music by its name.
 named = [
   "reproduce", "play", "pon la canción", "pon la rola", "pon la playlist", "pon la playlist de", "pon mi playlist", "pon mi playlist de",
@@ -104,6 +118,26 @@ and = ["y"]
 many = [["lunes"], ["martes"], ["miércoles"], ["jueves"], ["viernes"], ["sábados"], ["domingos"]]
 
 [requests]
+# Words between two requests in one sentence.
+then = ["y", "luego", "después", "también", "e"]
+browser_link = ["en", "de", "con"]
+new_tab = ["nueva pestaña", "pestaña nueva", "abre una pestaña", "abre una pestaña nueva", "abre una nueva pestaña", "abre otra pestaña"]
+private_window = [
+  "ventana privada", "ventana de incógnito", "abre una ventana privada", "abre una ventana de incógnito", "abre una ventana en incógnito",
+  "nueva ventana privada", "nueva ventana de incógnito",
+]
+close_tab = ["cierra la pestaña", "cierra esta pestaña", "cierra pestaña"]
+reload = ["recarga la página", "recarga la pestaña", "recarga esta página", "actualiza la página", "refresca la página"]
+page_back = ["página anterior", "ve a la página anterior", "regresa a la página anterior", "vuelve a la página anterior"]
+page_forward = ["página siguiente", "siguiente página", "ve a la página siguiente", "ve a la siguiente página"]
+find_tab = [
+  "ve a la pestaña de", "ve a la pestaña", "cambia a la pestaña de", "cambia a la pestaña", "busca la pestaña de",
+  "busca la pestaña", "muéstrame la pestaña de", "abre la pestaña de",
+]
+copy_address = [
+  "copia el enlace de la página", "copia el link de la página", "copia el enlace de esta página", "copia el link de esta página", "copia la dirección de la página",
+  "copia la dirección de esta página",
+]
 polite = ["oye", "hey", "kaleido", "por", "favor", "puedes", "podrías"]
 articles = ["el", "la", "los", "las", "app", "aplicación", "de", "a"]
 ending = ["por", "favor"]

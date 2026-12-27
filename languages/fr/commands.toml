@@ -34,6 +34,15 @@ stop = [
 until = ["jusqu'", "jusque"]
 
 [music]
+shuffle = ["lecture aléatoire", "mode aléatoire", "aléatoire", "mélange les chansons"]
+in_order = ["désactive la lecture aléatoire", "désactive le mode aléatoire", "arrête la lecture aléatoire", "coupe la lecture aléatoire"]
+repeat = ["active la répétition", "répète la playlist", "répète l'album"]
+play_once = ["désactive la répétition", "arrête de répéter", "arrête la répétition"]
+favorite = ["j'aime cette chanson", "j'adore cette chanson", "ajoute cette chanson à mes favoris"]
+name_song = [
+  "c'est quoi cette chanson", "quelle est cette chanson", "quel est ce morceau", "qu'est-ce qui passe", "comment s'appelle cette chanson",
+  "qui chante",
+]
 # What starts a request for music by its name.
 named = [
   "joue", "écoute", "mets la chanson", "mets la playlist", "mets ma playlist", "mets ma playlist de", "mets l'album",
@@ -108,6 +117,17 @@ and = ["et"]
 many = [["lundis"], ["mardis"], ["mercredis"], ["jeudis"], ["vendredis"], ["samedis"], ["dimanches"]]
 
 [requests]
+# Words between two requests in one sentence.
+then = ["et", "puis", "ensuite", "aussi"]
+browser_link = ["dans", "sur", "avec", "de"]
+new_tab = ["nouvel onglet", "ouvre un onglet", "ouvre un nouvel onglet"]
+private_window = ["fenêtre privée", "fenêtre de navigation privée", "ouvre une fenêtre privée", "nouvelle fenêtre privée", "navigation privée"]
+close_tab = ["ferme l'onglet", "ferme cet onglet"]
+reload = ["recharge la page", "recharge l'onglet", "recharge cette page", "actualise la page", "rafraîchis la page"]
+page_back = ["page précédente", "reviens à la page précédente", "retourne à la page précédente"]
+page_forward = ["page suivante", "va à la page suivante"]
+find_tab = ["va à l'onglet de", "va à l'onglet", "va sur l'onglet de", "va sur l'onglet", "trouve l'onglet de", "trouve l'onglet"]
+copy_address = ["copie le lien de la page", "copie le lien de cette page", "copie l'adresse de la page", "copie l'adresse de cette page"]
 polite = ["salut", "bonjour", "dis", "kaleido", "s'il te plaît", "s'il vous plaît", "peux-tu", "peux tu", "tu peux", "pourrais-tu", "tu pourrais"]
 articles = ["le", "la", "les", "l'", "app", "appli", "application", "de", "du", "d'", "à", "au"]
 ending = ["s'il te plaît", "s'il vous plaît"]

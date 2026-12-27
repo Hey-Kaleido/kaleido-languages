@@ -1,5 +1,5 @@
 {
-  "NSAppleEventsUsageDescription": "Kaleidoは依頼されたときだけ、ミュージックやSpotifyを操作し、再生中のジャケットを表示し、メモを保存したりライト／ダークモードを切り替えたりします。",
+  "NSAppleEventsUsageDescription": "Kaleidoは依頼されたときだけ、ミュージック、Spotify、ブラウザを操作し、再生中のジャケットを表示し、メモを保存したりライト／ダークモードを切り替えたりします。",
   "NSAudioCaptureUsageDescription": "Kaleidoは選んだ音量で再生するためだけにアプリの音声を取得します。録音は一切行いません。",
   "NSCalendarsFullAccessUsageDescription": "Kaleidoは次の予定を表示し、依頼された予定を追加します。カレンダーがこのMacの外に出ることはありません。",
   "NSCameraUsageDescription": "Kaleidoが通話前のミラーを表示します。録画は一切行いません。",
