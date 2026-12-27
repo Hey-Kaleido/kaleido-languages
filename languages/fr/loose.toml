@@ -1,0 +1,13 @@
+# Façons libres de demander, par l'outil qui donne le résultat. Un modèle lit les plus proches avant de décider.
+play_music = ["un truc qui bouge pour faire le ménage", "mets du jazz", "j'ai envie d'écouter du rock", "mets une chanson joyeuse"]
+control_music = ["passe celle-ci", "assez de musique", "j'adore celle-ci"]
+change_sound = ["on n'entend presque rien", "c'est trop fort", "baisse un peu"]
+calendar_event = ["j'ai le dentiste lundi à 9 heures"]
+reminder = ["ne me laisse pas oublier les clés", "je dois payer le loyer vendredi"]
+start_timer = ["préviens-moi dans dix minutes"]
+open_app = ["il me faut le navigateur", "montre-moi mes photos"]
+search = ["où manger une pizza"]
+dark_or_light = ["l'écran est trop lumineux la nuit"]
+computer_load = ["l'ordinateur rame"]
+answer = ["pourquoi le ciel est bleu", "raconte-moi une histoire", "je suis triste"]
+show_day = ["ai-je des rendez-vous cet après-midi", "qu'est-ce qui m'attend demain"]

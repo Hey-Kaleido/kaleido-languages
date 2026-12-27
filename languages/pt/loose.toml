@@ -1,0 +1,12 @@
+# Maneiras soltas de pedir, pela ferramenta que dá o resultado. Um modelo lê as mais parecidas antes de decidir.
+play_music = ["algo animado para limpar a casa", "toque samba", "quero ouvir rock dos anos oitenta", "coloca uma música calma"]
+control_music = ["pula essa", "chega de música", "adoro essa"]
+change_sound = ["quase não dá para ouvir", "está muito alto", "abaixa um pouco"]
+calendar_event = ["tenho dentista na segunda às 9"]
+reminder = ["não me deixe esquecer as chaves", "tenho que pagar o aluguel na sexta"]
+start_timer = ["me avisa em dez minutos"]
+open_app = ["preciso do navegador", "mostra minhas fotos"]
+search = ["onde posso comer pizza"]
+dark_or_light = ["a tela está muito clara de noite"]
+computer_load = ["o computador está muito lento"]
+answer = ["por que o céu é azul", "me conta uma história", "estou triste"]

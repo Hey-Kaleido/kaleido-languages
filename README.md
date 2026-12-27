@@ -25,11 +25,13 @@ flowchart LR
   subgraph folder["languages/pt"]
     commands[commands.toml]
     examples[examples.toml]
+    loose[loose.toml]
     interface[interface.json]
     permissions[permissions.json]
   end
   commands -->|what people say| parser[Commands without a model]
   examples -->|sentences to try| tests[Tests]
+  loose -->|how people really ask| model[Model on the computer]
   interface -->|what Kaleido says| app[Windows, menus, answers]
   permissions -->|why it asks| app
 ```
@@ -39,6 +41,7 @@ flowchart LR
 | `language.toml` | Its own name, its order, and whether it is a draft |
 | `commands.toml` | Optional. Ways to ask for each thing, and words for time, numbers and units |
 | `examples.toml` | Goes with `commands.toml`. Sentences, each with the command it must produce |
+| `loose.toml` | Optional. Loose ways to ask, by the tool that gives the result. A model on the computer reads the closest ones before it decides |
 | `interface.json` | Every text of the app. The key is the English text |
 | `permissions.json` | Why Kaleido asks for the calendar, the microphone and so on |
 
