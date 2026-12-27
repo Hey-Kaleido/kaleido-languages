@@ -29,6 +29,18 @@ stop = ["pode dormir", "deixe dormir", "deixa dormir", "deixe o mac dormir", "de
 until = ["até"]
 
 [music]
+# What starts a request for music by its name.
+named = [
+  "toque", "toca", "tocar", "reproduza", "toque a música", "toca a música",
+  "toque a playlist", "toca a playlist", "toque minha playlist", "toque minha playlist de", "toca minha playlist", "toca minha playlist de", "toque o álbum", "toca o álbum",
+  "coloque a playlist", "coloca a playlist", "coloque a música", "coloca a música", "toque músicas de", "toca músicas de",
+  "quero ouvir", "quero escutar",
+]
+# Words after those that name nothing.
+anything = [
+  "música", "a música", "uma música", "minha música", "algo", "isso",
+  "isto", "o vídeo", "um vídeo", "a playlist",
+]
 play = [
   "toque música", "toca música", "tocar música", "toque a música", "toca a música", "coloque música", "coloca música", "põe música", "bota música", "dá play",
   "continue a música", "continua a música",

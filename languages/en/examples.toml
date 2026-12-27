@@ -68,6 +68,14 @@ say = "play music"
 does = 'Music { action: Play }'
 
 [[example]]
+say = "play the playlist Gym"
+does = 'PlayMusic { query: "Gym", service: None }'
+
+[[example]]
+say = "play Paper Boats on Spotify"
+does = 'PlayMusic { query: "Paper Boats", service: Some(Spotify) }'
+
+[[example]]
 say = "what do I have today"
 does = 'ShowDay'
 

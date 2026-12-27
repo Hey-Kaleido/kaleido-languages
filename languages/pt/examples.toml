@@ -76,6 +76,14 @@ say = "toque música"
 does = 'Music { action: Play }'
 
 [[example]]
+say = "toque a playlist Treino"
+does = 'PlayMusic { query: "Treino", service: None }'
+
+[[example]]
+say = "toca Lua Azul no Spotify"
+does = 'PlayMusic { query: "Lua Azul", service: Some(Spotify) }'
+
+[[example]]
 say = "o que tenho hoje"
 does = 'ShowDay'
 

@@ -28,6 +28,20 @@ stop = ["deja dormir", "puedes dormir", "ya duérmete", "duérmete", "deja de es
 until = ["hasta"]
 
 [music]
+# What starts a request for music by its name.
+named = [
+  "reproduce", "play", "pon la canción", "pon la rola", "pon la playlist", "pon la playlist de", "pon mi playlist", "pon mi playlist de",
+  "pon la lista", "pon mi lista", "pon el álbum", "pon el disco", "pon música de", "pon canciones de",
+  "ponme la canción", "ponme la playlist", "ponme música de", "ponme canciones de", "reproduce la canción", "reproduce la playlist",
+  "reproduce mi playlist", "reproduce mi playlist de", "reproduce el álbum", "reproduce música de", "reproduce canciones de", "quiero escuchar", "quiero escuchar a",
+  "quiero oír", "quiero oír a",
+]
+# Words after those that name nothing.
+anything = [
+  "música", "la música", "mi música", "algo", "algo de música", "una canción",
+  "esto", "eso", "el video", "el vídeo", "un video", "la canción",
+  "la playlist",
+]
 play = ["pon música", "pon la música", "reproduce", "dale play", "play", "continúa la música"]
 play_alone = []
 pause = ["pausa", "pausar", "para la música", "detén la música", "quita la música"]

@@ -34,6 +34,17 @@ stop = [
 until = ["jusqu'", "jusque"]
 
 [music]
+# What starts a request for music by its name.
+named = [
+  "joue", "écoute", "mets la chanson", "mets la playlist", "mets ma playlist", "mets ma playlist de", "mets l'album",
+  "mets la musique de", "mets de la musique de", "mets des chansons de", "joue la chanson", "joue la playlist", "joue ma playlist", "joue ma playlist de",
+  "joue l'album", "joue la musique de", "joue de la musique de", "lance la playlist", "lance ma playlist", "je veux écouter",
+]
+# Words after those that name nothing.
+anything = [
+  "musique", "la musique", "de la musique", "ma musique", "une chanson", "quelque chose",
+  "ça", "la vidéo", "une vidéo", "la chanson", "la playlist",
+]
 play = [
   "mets de la musique", "mets la musique", "lance la musique", "lance de la musique", "joue de la musique", "reprends la musique", "remets la musique",
 ]

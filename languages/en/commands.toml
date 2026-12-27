@@ -33,6 +33,17 @@ stop = ["go to sleep", "let it sleep", "let my mac sleep", "let the mac sleep", 
 until = ["until", "till"]
 
 [music]
+# What starts a request for music by its name.
+named = [
+  "play", "put on", "play the song", "play the playlist", "play my playlist", "play the album",
+  "play music by", "play songs by", "I want to listen to", "I want to hear",
+]
+# Words after those that name nothing.
+anything = [
+  "music", "the music", "some music", "my music", "a song", "something",
+  "it", "this", "that", "the video", "a video", "the song",
+  "the playlist",
+]
 play = ["play music", "play the music", "play some music", "resume", "resume the music"]
 # Only when it is the whole sentence.
 play_alone = ["play"]
