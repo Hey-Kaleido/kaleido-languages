@@ -11,9 +11,8 @@ The most useful thing you can do if you speak a language marked as a draft. Read
 3. Translate the values of `interface.json` and `permissions.json`, never the keys.
 4. In `commands.toml` write what people say, not a translation of the English phrases. The comments of the English file explain each list. A list that makes no sense in the language may be empty.
 5. In `examples.toml` write at least one sentence for each command of the English file.
-6. In `loose.toml` write how people really ask, without naming the thing: "my eyes hurt" for `dark_or_light`. Use the tools of the English and Spanish files.
 
-Steps 4 to 6 can wait: without those files the language has only its interface. Then leave in English the examples of requests, such as "Open Calendar", because they must work when someone clicks them.
+Steps 4 and 5 can wait: without those files the language has only its interface. Then leave in English the examples of requests, such as "Open Calendar", because they must work when someone clicks them.
 
 Details that matter:
 
