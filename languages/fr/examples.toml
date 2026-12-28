@@ -256,6 +256,14 @@ say = "contrôles rapides"
 does = 'ShowControls'
 
 [[example]]
+say = "quel temps fait-il"
+does = 'ShowWeather'
+
+[[example]]
+say = "ajoute le widget météo"
+does = 'SetWidget { kind: Weather, on: true }'
+
+[[example]]
 say = "volume des applications"
 does = 'ShowMixer'
 

@@ -211,6 +211,13 @@ chat = ["chat twitch", "chat de twitch", "chat du live", "chat du stream", "chat
 theme = ["thème"]
 hide = ["masque", "cache", "enlève"]
 controls = ["contrôles", "contrôles rapides", "centre de contrôle", "mes contrôles"]
+weather = [
+  "météo", "la météo", "météo du jour", "météo de demain", "météo demain",
+  "prévisions météo", "quel temps fait-il", "quel temps fait il", "quel temps fait-il aujourd'hui", "quel temps fera-t-il demain",
+  "il fait quel temps", "quelle est la météo", "va-t-il pleuvoir", "va-t-il pleuvoir demain", "il va pleuvoir",
+  "il va pleuvoir demain", "est-ce qu'il va pleuvoir", "est-ce qu'il va pleuvoir demain", "est-ce qu'il pleut", "il pleut",
+  "il fait froid dehors", "il fait chaud dehors",
+]
 wallpaper = ["fond d'écran", "fonds d'écran"]
 widget = ["widget", "widgets"]
 remove = ["enlève", "enlever", "retire", "retirer", "supprime", "masque", "cache"]
@@ -235,6 +242,7 @@ music = ["musique"]
 focus = ["minuteur", "concentration"]
 load = ["processeur", "mémoire", "performances"]
 week = ["semaine"]
+weather = ["météo", "temps"]
 
 [places]
 you_tube = ["youtube"]

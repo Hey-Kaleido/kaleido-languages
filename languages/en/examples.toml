@@ -240,6 +240,14 @@ say = "quick controls"
 does = 'ShowControls'
 
 [[example]]
+say = "what's the weather"
+does = 'ShowWeather'
+
+[[example]]
+say = "add the weather widget"
+does = 'SetWidget { kind: Weather, on: true }'
+
+[[example]]
 say = "volume mixer"
 does = 'ShowMixer'
 

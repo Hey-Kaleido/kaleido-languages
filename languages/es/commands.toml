@@ -223,6 +223,15 @@ chat = [
 theme = ["tema"]
 hide = ["oculta", "esconde", "quita"]
 controls = ["controles", "controles rápidos", "centro de control", "mis controles"]
+weather = [
+  "clima", "tiempo de hoy", "tiempo de mañana", "clima de hoy", "clima de mañana",
+  "clima para hoy", "clima para mañana", "pronóstico", "pronóstico del tiempo", "pronóstico del clima",
+  "qué clima hace", "qué clima hay", "qué clima hace hoy", "qué clima hará mañana", "qué clima va a hacer",
+  "qué clima va a hacer mañana", "qué tiempo hace", "qué tiempo hace hoy", "qué tiempo hará mañana", "qué tiempo va a hacer",
+  "qué tiempo va a hacer mañana", "cómo está el clima", "cómo está el clima hoy", "cómo va a estar el clima", "cómo va a estar el clima mañana",
+  "cómo estará el clima mañana", "cómo está el tiempo", "va a llover", "va a llover hoy", "va a llover mañana",
+  "lloverá hoy", "lloverá mañana", "está lloviendo", "hace frío afuera", "hace calor afuera",
+]
 wallpaper = ["fondo de pantalla", "fondos de pantalla", "fondo de escritorio", "fondo del escritorio"]
 widget = ["widget", "widgets"]
 remove = ["quita", "quitar", "quítame", "oculta", "esconde", "elimina", "borra"]
@@ -247,6 +256,7 @@ music = ["música"]
 focus = ["temporizador", "enfoque"]
 load = ["procesador", "memoria", "rendimiento"]
 week = ["semana"]
+weather = ["clima", "tiempo", "pronóstico"]
 
 [places]
 you_tube = ["youtube"]

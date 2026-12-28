@@ -8,6 +8,7 @@ calendar_event = ["nos vemos con Luis el jueves a las 5", "tengo dentista el lun
 reminder = ["que no se me pase regar las plantas mañana", "tengo que pagar la renta el viernes", "acuérdame de las llaves"]
 write_note = ["guarda este dato: la clave del portón es azul", "apunta una idea para la fiesta", "anótame los precios del mercado"]
 show_day = ["enséñame mi agenda", "estoy ocupado hoy", "qué me falta por hacer"]
+weather = ["necesito paraguas", "me llevo chamarra", "hace bonito día afuera", "qué tanto frío va a hacer en la noche"]
 start_timer = ["dame 20 minutos para estudiar", "avísame en diez minutos", "despiértame en una hora", "ponme un temporizador"]
 stop_timer = ["ya no necesito el temporizador"]
 open_app = ["enséñame mis fotos", "necesito los mensajes", "la aplicación para escribir documentos", "ábreme los mapas"]

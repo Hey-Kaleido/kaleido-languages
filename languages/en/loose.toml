@@ -8,6 +8,7 @@ calendar_event = ["I have a meeting with Paul on thursday at 5", "put a call wit
 reminder = ["don't let me forget the keys", "I have to pay the rent on friday", "tell me to water the plants tomorrow"]
 write_note = ["keep this somewhere: the gate code is blue", "jot down an idea for the party"]
 show_day = ["am I busy today", "what is on my plate"]
+weather = ["do I need an umbrella", "should I take a jacket", "is it nice outside", "how cold will it get tonight"]
 start_timer = ["give me 20 minutes to study", "let me know in ten minutes", "wake me up in an hour"]
 open_app = ["get me to my messages", "I need the browser", "show me my photos", "the app for writing documents"]
 close_app = ["get rid of Slack", "I am done with Word"]

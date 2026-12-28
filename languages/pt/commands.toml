@@ -220,6 +220,12 @@ chat = ["chat da twitch", "chat do twitch", "chat da live", "chat do stream", "c
 theme = ["tema"]
 hide = ["oculte", "oculta", "esconda", "esconde", "tire", "tira"]
 controls = ["controles", "controles rápidos", "central de controle", "meus controles"]
+weather = [
+  "clima", "tempo hoje", "tempo amanhã", "clima de hoje", "clima de amanhã",
+  "previsão do tempo", "previsão", "como está o tempo", "como está o tempo hoje", "como está o clima",
+  "como vai estar o tempo", "como vai estar o tempo amanhã", "qual é a previsão do tempo", "vai chover", "vai chover hoje",
+  "vai chover amanhã", "está chovendo", "está frio lá fora", "está calor lá fora",
+]
 wallpaper = ["papel de parede", "papéis de parede", "plano de fundo"]
 widget = ["widget", "widgets"]
 remove = ["remova", "remove", "remover", "tire", "tira", "oculte", "esconda", "exclua", "apague"]
@@ -244,6 +250,7 @@ music = ["música"]
 focus = ["temporizador", "foco"]
 load = ["processador", "memória", "desempenho"]
 week = ["semana"]
+weather = ["clima", "tempo", "previsão"]
 
 [places]
 you_tube = ["youtube"]
