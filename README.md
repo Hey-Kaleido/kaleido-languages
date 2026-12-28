@@ -40,11 +40,12 @@ flowchart LR
 | `commands.toml` | Optional. Ways to ask for each thing, and words for time, numbers and units. Used only when no model is chosen: a model understands requests by itself, in any language it speaks |
 | `examples.toml` | Goes with `commands.toml`. Sentences, each with the command it must produce |
 | `interface.json` | Every text of the app. The key is the English text |
+| `desktop.json` | Texts that only the app for Windows and Linux says, where the other one says "Mac" |
 | `permissions.json` | Why Kaleido asks for the calendar, the microphone and so on |
 
 ## What a voice is
 
-One file in `voices`. It says where a voice that runs on the computer can be downloaded, the hash of each of its files, its languages and its license. Kaleido can read voices made for the `supertonic` engine. Another engine needs code in the app first.
+One file in `voices`. It says where a voice that runs on the computer can be downloaded, the hash of each of its files, its languages, its speakers with the `names` people see, and its license. The lowest `rank` is used first. `reacts` says that it can laugh and sigh, and `is_retired` that a better one replaced it. Kaleido can read voices made for the `supertonic` engine. Another engine needs code in the app first.
 
 ## Help
 

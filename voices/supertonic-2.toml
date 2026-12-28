@@ -3,6 +3,9 @@ id = "supertonic-2"
 name = "Supertonic 2"
 author = "Supertone"
 engine = "supertonic"
+rank = 2
+# Offered only to who already has it: Supertonic 3 replaces it.
+is_retired = true
 license = "BigScience OpenRAIL-M"
 license_url = "https://huggingface.co/Supertone/supertonic-2/blob/main/LICENSE"
 source = "https://huggingface.co/Supertone/supertonic-2/resolve/75e6727618a02f323c720cba9478152d4bc16ca4"

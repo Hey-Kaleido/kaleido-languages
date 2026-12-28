@@ -8,7 +8,7 @@ The most useful thing you can do if you speak a language marked as a draft. Read
 
 1. Copy `languages/en` to a folder named with the two letters of the language, such as `languages/it`.
 2. In `language.toml` write its own name for itself and the next free `rank`.
-3. Translate the values of `interface.json` and `permissions.json`, never the keys.
+3. Translate the values of `interface.json`, `desktop.json` and `permissions.json`, never the keys.
 4. In `commands.toml` write what people say, not a translation of the English phrases. The comments of the English file explain each list. A list that makes no sense in the language may be empty.
 5. In `examples.toml` write at least one sentence for each command of the English file.
 
