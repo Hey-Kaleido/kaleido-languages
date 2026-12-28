@@ -45,7 +45,7 @@ flowchart LR
 
 ## What a voice is
 
-One file in `voices`. It says where a voice that runs on the computer can be downloaded, the hash of each of its files, its languages, its speakers with the `names` people see, and its license. The lowest `rank` is used first. `reacts` says that it can laugh and sigh, and `is_retired` that a better one replaced it. Kaleido can read voices made for the `supertonic` engine. Another engine needs code in the app first.
+One file in `voices`. It says where a voice that runs on the computer can be downloaded, the hash of each of its files, its languages, its speakers with the `names` people see, and its license. The lowest `rank` is used first. `reacts` says that it can laugh and sigh, and `is_retired` that a better one replaced it. Kaleido can read voices made for the `supertonic` engine and, on Macs with Apple silicon, for `qwen3` and `voxcpm2`, whose speakers are described in `styles`. Another engine needs code in the app first.
 
 ## Help
 

@@ -7,6 +7,7 @@ rank = 1
 license = "BigScience OpenRAIL-M"
 license_url = "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
 source = "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323"
+sample_rate = 44_100
 languages = [
   "ar", "bg", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "hi", "hr", "hu", "id", "it", "ja", "ko", "lt", "lv", "nl", "pl", "pt", "ro",
   "ru", "sk", "sl", "sv", "tr", "uk", "vi",

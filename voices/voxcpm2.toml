@@ -1,0 +1,47 @@
+# One exact revision and the hash of every file, so what people download can never change.
+id = "voxcpm2"
+name = "VoxCPM2"
+author = "OpenBMB"
+# Only for Macs with Apple silicon: the app speaks with it through its helper.
+engine = "voxcpm2"
+rank = 4
+license = "Apache-2.0"
+license_url = "https://huggingface.co/openbmb/VoxCPM2"
+source = "https://huggingface.co/mlx-community/VoxCPM2-8bit/resolve/d52725898a0675703f7f9ddc5a4d1a3cdbb99032"
+sample_rate = 48_000
+languages = ["de", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "ru", "tr", "zh"]
+voices = ["sol", "nube", "rio", "roble"]
+names = ["Sol", "Nube", "Río", "Roble"]
+reacts = true
+# This model has no speakers of its own: it invents one from each description, in English.
+styles = [
+  "A young woman, warm, close and natural voice, smiling, conversational",
+  "A woman in her thirties, calm, soft and clear voice, unhurried",
+  "A young man, friendly, relaxed and bright voice, conversational",
+  "A man in his forties, deep, warm and calm voice",
+]
+
+files = [
+  { path = "README.md", size = 2_223, sha256 = "0d642ce09804a3517762ab1a6a9997bd0263d229ec39fc4a0f767868298a8709" },
+  { path = "config.json", size = 5_332, sha256 = "005406ee534a26bc1821055f8c38ffa46fa6c3d3362bd04af5673a44689d92b8" },
+  { path = "model.safetensors", size = 3_221_772_935, sha256 = "c07c59aca742fe8f53384a3da4d8a3b3fd98ddc77066dd4bd35b51e08c34a72f" },
+  { path = "special_tokens_map.json", size = 1_632, sha256 = "068594063e37662c02b21acf42ebb334ef6a74fb810e68a2368f88f08351de76" },
+  { path = "tokenizer.json", size = 3_676_772, sha256 = "f8984687e4a92a3503d521396d454b7d68e9fdaab2a0288eb3536c7c1aa4bc20" },
+  { path = "tokenizer_config.json", size = 4_952, sha256 = "466575c55f0cf49530666c2e46ed14f26237dbd227ba7f4bb3bbec93df90edfc" },
+]
+
+# What each speaker says once in each language, to be recognized afterwards.
+[samples]
+de = "Hallo, schön, dass du da bist. Ich habe mir deinen Tag angesehen, und wir haben genug Zeit für alles."
+en = "Hi, it is good to see you. I took a look at your day, and we have enough time for everything."
+es = "Hola, qué gusto verte. Ya le eché un ojo a tu día, y tenemos tiempo de sobra para todo."
+fr = "Salut, ça fait plaisir de te voir. J’ai regardé ta journée, et on a le temps de tout faire."
+it = "Ciao, che bello vederti. Ho dato un’occhiata alla tua giornata, e abbiamo tempo per tutto."
+ja = "こんにちは、会えてうれしいです。今日の予定を見ましたが、時間は十分にありますよ。"
+ko = "안녕하세요, 만나서 반가워요. 오늘 일정을 살펴봤는데, 시간은 충분해요."
+nl = "Hoi, wat fijn je te zien. Ik heb naar je dag gekeken, en we hebben genoeg tijd voor alles."
+pl = "Cześć, miło cię widzieć. Zerknęłam na twój dzień i mamy dość czasu na wszystko."
+pt = "Oi, que bom ver você. Dei uma olhada no seu dia, e temos tempo de sobra para tudo."
+ru = "Привет, рада тебя видеть. Я посмотрела на твой день, и у нас хватит времени на всё."
+tr = "Merhaba, seni görmek ne güzel. Gününe bir göz attım, her şey için yeterince zamanımız var."
+zh = "你好，很高兴见到你。我看了一下你今天的安排，时间很充裕。"
